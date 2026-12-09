@@ -1,0 +1,2027 @@
+[
+  {
+    "split": "dev",
+    "task_id": "10_418",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "12_186",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "4_326",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "11_193",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "16_65",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "14_179",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "9_587",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "11_218",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "6_384",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "9_479",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "11_159",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "9_528",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "10_413",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "10_352",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "6_385",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "22_69",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "11_211",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "10_313",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "14_175",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "9_474",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "9_662",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "10_386",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "3_14",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "14_209",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "9_579",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "6_314",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "0_14",
+    "max_steps": 100
+  },
+  {
+    "split": "dev",
+    "task_id": "4_280",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "6_378",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "9_655",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "12_161",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "10_448",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "6_360",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "10_389",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "4_287",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "6_364",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "9_640",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "10_409",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "9_523",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "19_25",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "6_284",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "8_14",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "9_485",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "4_286",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "12_180",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "15_85",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "14_177",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "12_209",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "10_394",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "3_18",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "11_173",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "4_281",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "11_221",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "1_14",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "3_16",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "12_216",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "15_90",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "10_376",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "21_87",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "11_213",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "4_300",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "14_203",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "6_285",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "11_216",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "11_188",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "11_176",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "14_206",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "16_77",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "4_253",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "22_87",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "4_299",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "6_358",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "4_292",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "6_291",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "12_214",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "21_67",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "1_16",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "20_83",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "12_221",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "4_325",
+    "max_steps": 120
+  },
+  {
+    "split": "dev",
+    "task_id": "22_91",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "22_84",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "13_150",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "16_84",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "16_68",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "14_181",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "22_76",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "12_202",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "23_7",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "20_88",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "12_206",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "13_184",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "21_68",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "12_218",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "13_187",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "0_15",
+    "max_steps": 100
+  },
+  {
+    "split": "dev",
+    "task_id": "20_84",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "20_66",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "13_214",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "18_25",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "7_11",
+    "max_steps": 20
+  },
+  {
+    "split": "dev",
+    "task_id": "14_164",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "21_66",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "14_154",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "13_198",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "20_68",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "14_165",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "13_209",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "13_185",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "0_20",
+    "max_steps": 100
+  },
+  {
+    "split": "dev",
+    "task_id": "19_21",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "22_80",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "21_64",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "13_179",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "21_78",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "13_192",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "0_17",
+    "max_steps": 100
+  },
+  {
+    "split": "dev",
+    "task_id": "3_20",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "15_72",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "21_69",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "13_158",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "16_64",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "15_88",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "1_17",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "21_80",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "16_85",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "20_80",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "22_82",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "16_86",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "1_18",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "19_26",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "16_78",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "3_19",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "17_21",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "15_65",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "21_72",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "18_20",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "16_88",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "3_15",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "21_85",
+    "max_steps": 12
+  },
+  {
+    "split": "dev",
+    "task_id": "20_78",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "16_87",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "19_23",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "22_70",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "22_85",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "20_72",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "17_19",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "18_18",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "20_73",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "1_15",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "15_84",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "1_19",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "20_92",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "18_22",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "15_80",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "15_71",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "24_5",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "24_4",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "2_19",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "22_71",
+    "max_steps": 10
+  },
+  {
+    "split": "dev",
+    "task_id": "8_10",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "2_15",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "15_62",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "18_26",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "2_18",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "23_8",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "15_68",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "23_6",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "17_18",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "2_16",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "18_23",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "19_24",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "3_17",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "19_22",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "0_16",
+    "max_steps": 100
+  },
+  {
+    "split": "dev",
+    "task_id": "19_19",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "19_18",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "7_13",
+    "max_steps": 20
+  },
+  {
+    "split": "dev",
+    "task_id": "17_23",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "7_12",
+    "max_steps": 20
+  },
+  {
+    "split": "dev",
+    "task_id": "18_19",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "8_13",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "2_17",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "18_21",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "0_19",
+    "max_steps": 100
+  },
+  {
+    "split": "dev",
+    "task_id": "2_14",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "17_20",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "18_24",
+    "max_steps": 15
+  },
+  {
+    "split": "dev",
+    "task_id": "2_20",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "1_20",
+    "max_steps": 80
+  },
+  {
+    "split": "dev",
+    "task_id": "17_17",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "19_20",
+    "max_steps": 30
+  },
+  {
+    "split": "dev",
+    "task_id": "17_16",
+    "max_steps": 60
+  },
+  {
+    "split": "dev",
+    "task_id": "17_22",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "0_21",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "0_22",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "0_23",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "0_24",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "0_25",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "0_26",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "0_27",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "0_28",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "0_29",
+    "max_steps": 100
+  },
+  {
+    "split": "test",
+    "task_id": "1_21",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "1_22",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "1_23",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "1_24",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "1_25",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "1_26",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "1_27",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "1_28",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "1_29",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_21",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_22",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_23",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_24",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_25",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_26",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_27",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_28",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "2_29",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_21",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_22",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_23",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_24",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_25",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_26",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_27",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_28",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "3_29",
+    "max_steps": 80
+  },
+  {
+    "split": "test",
+    "task_id": "4_327",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_328",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_329",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_330",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_331",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_332",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_333",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_334",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_335",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "4_336",
+    "max_steps": 120
+  },
+  {
+    "split": "test",
+    "task_id": "6_405",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_406",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_407",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_408",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_409",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_410",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_411",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_412",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_413",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "6_414",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "7_15",
+    "max_steps": 20
+  },
+  {
+    "split": "test",
+    "task_id": "7_16",
+    "max_steps": 20
+  },
+  {
+    "split": "test",
+    "task_id": "7_17",
+    "max_steps": 20
+  },
+  {
+    "split": "test",
+    "task_id": "7_18",
+    "max_steps": 20
+  },
+  {
+    "split": "test",
+    "task_id": "7_19",
+    "max_steps": 20
+  },
+  {
+    "split": "test",
+    "task_id": "8_15",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "8_16",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "8_17",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "8_18",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "8_19",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_675",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_676",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_677",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_678",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_679",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_680",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_681",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_682",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_683",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "9_684",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_450",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_451",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_452",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_453",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_454",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_455",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_456",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_457",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_458",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "10_459",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "11_225",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_226",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_227",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_228",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_229",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_230",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_231",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_232",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_233",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "11_234",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_225",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_226",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_227",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_228",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_229",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_230",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_231",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_232",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_233",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "12_234",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_225",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_226",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_227",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_228",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_229",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_230",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_231",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_232",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_233",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "13_234",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_225",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_226",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_227",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_228",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_229",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_230",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_231",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_232",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_233",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "14_234",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "15_93",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_94",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_95",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_96",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_97",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_98",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_99",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_100",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_101",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "15_102",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "16_93",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_94",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_95",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_96",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_97",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_98",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_99",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_100",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_101",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "16_102",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "17_24",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "17_25",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "17_26",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "17_27",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "17_28",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "17_29",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "17_30",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "17_31",
+    "max_steps": 60
+  },
+  {
+    "split": "test",
+    "task_id": "18_27",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "18_28",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "18_29",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "18_30",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "18_31",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "18_32",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "18_33",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "18_34",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "18_35",
+    "max_steps": 15
+  },
+  {
+    "split": "test",
+    "task_id": "19_27",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "19_28",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "19_29",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "19_30",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "19_31",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "19_32",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "19_33",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "19_34",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "19_35",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "20_93",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_94",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_95",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_96",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_97",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_98",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_99",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_100",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_101",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "20_102",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "21_93",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_94",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_95",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_96",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_97",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_98",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_99",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_100",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_101",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "21_102",
+    "max_steps": 12
+  },
+  {
+    "split": "test",
+    "task_id": "22_93",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_94",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_95",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_96",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_97",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_98",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_99",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_100",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_101",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "22_102",
+    "max_steps": 10
+  },
+  {
+    "split": "test",
+    "task_id": "23_9",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "23_10",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "23_11",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "23_12",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "23_13",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "24_6",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "24_7",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "24_8",
+    "max_steps": 30
+  },
+  {
+    "split": "test",
+    "task_id": "24_9",
+    "max_steps": 30
+  }
+]

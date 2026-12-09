@@ -1,0 +1,173 @@
+# MIT License
+#
+# Copyright (c) 2023 Princeton Natural Language Processing
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+
+--- a/agent_system/environments/env_package/webshop/webshop/web_agent_site/engine/engine.py
++++ b/agent_system/environments/env_package/webshop/webshop/web_agent_site/engine/engine.py
+@@ -13,7 +13,6 @@
+ from rank_bm25 import BM25Okapi
+ from flask import render_template_string
+ from rich import print
+-from pyserini.search.lucene import LuceneSearcher
+ 
+ from web_agent_site.utils import (
+     BASE_DIR,
+@@ -28,6 +27,7 @@
+ SEARCH_RETURN_N = 50
+ PRODUCT_WINDOW = 10
+ TOP_K_ATTR = 10
++_PRODUCT_STRUCTURE_CACHE = {}
+ 
+ END_BUTTON = 'Buy Now'
+ NEXT_PAGE = 'Next >'
+@@ -177,11 +177,25 @@
+     return top_n_products[(page - 1) * PRODUCT_WINDOW:page * PRODUCT_WINDOW]
+ 
+ 
++_PRICE_COLUMNS = {}
++
++
++def _price_columns(all_products):
++    key = id(all_products)
++    cached = _PRICE_COLUMNS.get(key)
++    if cached is None:
++        # Detach compact fields from the large product-object graph before fork.
++        import pickle
++        rows = [(p['asin'], p['pricing'][:2] if p['pricing'] else ()) for p in all_products]
++        rows = pickle.loads(pickle.dumps(rows, protocol=pickle.HIGHEST_PROTOCOL))
++        cached = (all_products, rows)
++        _PRICE_COLUMNS[key] = cached
++    return cached[1]
++
++
+ def generate_product_prices(all_products):
+     product_prices = dict()
+-    for product in all_products:
+-        asin = product['asin']
+-        pricing = product['pricing']
++    for asin, pricing in _price_columns(all_products):
+         if not pricing:
+             price = 100.0
+         elif len(pricing) == 1:
+@@ -193,6 +207,9 @@
+ 
+ 
+ def init_search_engine(num_products=None):
++    # Keep JVM initialization inside each environment worker. This lets the
++    # parent preload immutable product data before forking human-goal workers.
++    from pyserini.search.lucene import LuceneSearcher
+     if num_products == 100:
+         indexes = 'indexes_100'
+     elif num_products == 1000:
+@@ -227,7 +244,32 @@
+     return products
+ 
+ 
+-def load_products(filepath, num_products=None, human_goals=True):
++def load_products(
++    filepath,
++    num_products=None,
++    human_goals=True,
++    attr_path=None,
++    human_attr_path=None,
++):
++    attr_path = attr_path or DEFAULT_ATTR_PATH
++    human_attr_path = human_attr_path or HUMAN_ATTR_PATH
++    cache_key = (
++        os.path.realpath(filepath),
++        num_products,
++        bool(human_goals),
++        os.path.realpath(attr_path),
++        os.path.realpath(human_attr_path),
++    )
++    cached = _PRODUCT_STRUCTURE_CACHE.get(cache_key)
++    if cached is not None:
++        all_products, product_item_dict, attribute_to_asins = cached
++        return (
++            all_products,
++            product_item_dict,
++            generate_product_prices(all_products),
++            attribute_to_asins,
++        )
++
+     # TODO: move to preprocessing step -> enforce single source of truth
+     with open(filepath) as f:
+         products = json.load(f)
+@@ -243,11 +285,11 @@
+     #     all_ratings[r['asin']] = r['average_rating']
+ 
+     if human_goals:
+-        with open(HUMAN_ATTR_PATH) as f:
++        with open(human_attr_path) as f:
+             human_attributes = json.load(f)
+-    with open(DEFAULT_ATTR_PATH) as f:
++    with open(attr_path) as f:
+         attributes = json.load(f)
+-    with open(HUMAN_ATTR_PATH) as f:
++    with open(human_attr_path) as f:
+         human_attributes = json.load(f)
+     print('Attributes loaded.')
+ 
+@@ -359,4 +401,9 @@
+ 
+     product_item_dict = {p['asin']: p for p in all_products}
+     product_prices = generate_product_prices(all_products)
++    _PRODUCT_STRUCTURE_CACHE[cache_key] = (
++        all_products,
++        product_item_dict,
++        attribute_to_asins,
++    )
+     return all_products, product_item_dict, product_prices, attribute_to_asins
+--- a/agent_system/environments/env_package/webshop/webshop/web_agent_site/envs/web_agent_text_env.py
++++ b/agent_system/environments/env_package/webshop/webshop/web_agent_site/envs/web_agent_text_env.py
+@@ -75,6 +75,8 @@
+             self.kwargs.get('num_products'),
+             self.kwargs.get('human_goals'),
+             self.kwargs.get('show_attrs', False),
++            self.kwargs.get('attr_path'),
++            self.kwargs.get('human_attr_path'),
+         ) if server is None else server
+         self.browser = SimBrowser(self.server)
+ 
+@@ -300,6 +302,8 @@
+         num_products=None,
+         human_goals=0,
+         show_attrs=False,
++        attr_path=None,
++        human_attr_path=None,
+     ):
+         """
+         Constructor for simulated server serving WebShop application
+@@ -313,7 +317,13 @@
+         # Load all products, goals, and search engine
+         self.base_url = base_url
+         self.all_products, self.product_item_dict, self.product_prices, _ = \
+-            load_products(filepath=file_path, num_products=num_products, human_goals=human_goals)
++            load_products(
++                filepath=file_path,
++                num_products=num_products,
++                human_goals=human_goals,
++                attr_path=attr_path,
++                human_attr_path=human_attr_path,
++            )
+         self.search_engine = init_search_engine(num_products=num_products)
+         self.goals = get_goals(self.all_products, self.product_prices, human_goals)
+         self.show_attrs = show_attrs

@@ -1,0 +1,82 @@
+{
+  "qwen25": {
+    "benchmark": "webshop",
+    "model_family": "qwen2.5",
+    "seed": 0,
+    "wm_failure_policy": "error_feedback",
+    "max_revisions": 3,
+    "environment": {
+      "parser_mode": "robust",
+      "max_steps": 15,
+      "history_length": 2,
+      "environment_seed": 1000,
+      "product_catalog": "small",
+      "goal_protocol": "gigpo_synthetic_128"
+    },
+    "agent": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "max_tokens": 4096,
+      "max_input_tokens": 28672,
+      "timeout": 300,
+      "retries": 3,
+      "top_logprobs": 0
+    },
+    "world_model": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "max_tokens": 1024,
+      "max_input_tokens": 28672,
+      "timeout": 300,
+      "retries": 3,
+      "top_logprobs": 0
+    }
+  },
+  "qwen35": {
+    "benchmark": "webshop",
+    "model_family": "qwen3.5",
+    "seed": 0,
+    "wm_failure_policy": "error_feedback",
+    "max_revisions": 3,
+    "environment": {
+      "parser_mode": "robust",
+      "max_steps": 15,
+      "history_length": 2,
+      "environment_seed": 1000,
+      "product_catalog": "small",
+      "goal_protocol": "gigpo_synthetic_128"
+    },
+    "agent": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "max_tokens": 1024,
+      "max_input_tokens": 31744,
+      "timeout": 300,
+      "retries": 3,
+      "top_logprobs": 0
+    },
+    "world_model": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "max_tokens": 1024,
+      "max_input_tokens": 31744,
+      "timeout": 300,
+      "retries": 3,
+      "top_logprobs": 0
+    }
+  }
+}

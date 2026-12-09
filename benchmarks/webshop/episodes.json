@@ -1,0 +1,1026 @@
+[
+  {
+    "draw": 0,
+    "batch": 24,
+    "worker_seed": 1000,
+    "reset_seed": 3976708484,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: melon berry, and size: xx-large tall, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 1,
+    "batch": 24,
+    "worker_seed": 1001,
+    "reset_seed": 536930143,
+    "task": "Find me high quality bathing accessories for dry hair with color: pink, and size: 26 inch x 10 inch, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 2,
+    "batch": 24,
+    "worker_seed": 1002,
+    "reset_seed": 1343112587,
+    "task": "Find me officially licensed, machine wash men's t-shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: pink, and fit type: women, and size: 3t, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 3,
+    "batch": 24,
+    "worker_seed": 1003,
+    "reset_seed": 3134804050,
+    "task": "Find me officially licensed, machine wash men's t-shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: silver, and fit type: youth, and size: 3t, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 4,
+    "batch": 24,
+    "worker_seed": 1004,
+    "reset_seed": 2595156981,
+    "task": "Find me slip resistant, non slip men's loafers & slip-ons with rubber outsole, rubber sole with color: r.brown-hole228, and size: 13, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 5,
+    "batch": 24,
+    "worker_seed": 1005,
+    "reset_seed": 1834276939,
+    "task": "Find me machine wash men's t-shirts with long sleeve with color: mossy oak country dna, and size: 4x-large big tall, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 6,
+    "batch": 24,
+    "worker_seed": 1006,
+    "reset_seed": 3837619830,
+    "task": "Find me men's shorts with comfortable fit, elastic waistband for gym workout, daily wear with color: blue, and size: large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 7,
+    "batch": 24,
+    "worker_seed": 1007,
+    "reset_seed": 3465085463,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: pink, and fit type: women, and size: 3t, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 8,
+    "batch": 24,
+    "worker_seed": 1008,
+    "reset_seed": 690293584,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: estate blue, and size: large tall, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 9,
+    "batch": 24,
+    "worker_seed": 1009,
+    "reset_seed": 830336728,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: purple, and fit type: women, and size: 2t, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 10,
+    "batch": 24,
+    "worker_seed": 1010,
+    "reset_seed": 2498788765,
+    "task": "Find me men's loafers & slip-ons with rubber outsole, rubber sole with color: yellow, and size: 10.5, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 11,
+    "batch": 24,
+    "worker_seed": 1011,
+    "reset_seed": 2636554919,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: navy, and fit type: youth, and size: 3x-large, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 12,
+    "batch": 24,
+    "worker_seed": 1012,
+    "reset_seed": 155594748,
+    "task": "Find me slim fit, wash cold, hand wash, machine wash men's henleys with short sleeve, regular fit with color: white, and size: x-large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 13,
+    "batch": 24,
+    "worker_seed": 1013,
+    "reset_seed": 4025670982,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: hawaiian ocean, and size: 6x, and price lower than 80.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 14,
+    "batch": 24,
+    "worker_seed": 1014,
+    "reset_seed": 134418689,
+    "task": "Find me hand wash women's sweaters with long sleeve, stretch fabric, polyester spandex for teen girls, daily wear with color: xnj-tshirt339-black, and size: x-large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 15,
+    "batch": 24,
+    "worker_seed": 1015,
+    "reset_seed": 1047427395,
+    "task": "Find me high power, non slip binoculars & scopes for bird watching with style: 10x50 uhd binoculars, and price lower than 190.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 16,
+    "batch": 24,
+    "worker_seed": 1016,
+    "reset_seed": 1978924013,
+    "task": "Find me men's polos with relaxed fit, needle sleeve with color: navy blue, and size: 4x-large, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 17,
+    "batch": 24,
+    "worker_seed": 1017,
+    "reset_seed": 195906281,
+    "task": "Find me slim fit men's henleys with short sleeve with color: 152- green, and size: 3x-large, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 18,
+    "batch": 24,
+    "worker_seed": 1018,
+    "reset_seed": 3242259249,
+    "task": "Find me men's loafers & slip-ons with rubber outsole, rubber sole with color: brown, and size: 8.5, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 19,
+    "batch": 24,
+    "worker_seed": 1019,
+    "reset_seed": 1919228449,
+    "task": "Find me eco friendly throw blankets with fleece throw with color: shamrockgoo9573, and size: 49x79in, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 20,
+    "batch": 24,
+    "worker_seed": 1020,
+    "reset_seed": 1643488576,
+    "task": "Find me machine wash, wash cold women's fashion hoodies & sweatshirts for dry clean, tumble dry with color: red, and size: 4x-large, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 21,
+    "batch": 24,
+    "worker_seed": 1021,
+    "reset_seed": 2058044219,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: navy, and fit type: men, and size: 4t, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 22,
+    "batch": 24,
+    "worker_seed": 1022,
+    "reset_seed": 487972840,
+    "task": "Find me home office furniture sets for dining room, living room with color: brown | beige, and item shape: runner, and size: 7 ft 8 in, and price lower than 80.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 23,
+    "batch": 24,
+    "worker_seed": 1023,
+    "reset_seed": 720859156,
+    "task": "Find me eco friendly throw blankets with fleece throw with color: clovergoo4857, and size: 39x49in, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 24,
+    "batch": 24,
+    "worker_seed": 1024,
+    "reset_seed": 867619125,
+    "task": "Find me slim fit, loose fit women's tops, tees & blouses with long sleeve, short sleeve with color: a01#red, and size: medium, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 25,
+    "batch": 24,
+    "worker_seed": 1025,
+    "reset_seed": 2014434092,
+    "task": "Find me machine washable window coverings for living room with color: charcoal grey, and size: 42\"w x 54\"l, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 26,
+    "batch": 24,
+    "worker_seed": 1026,
+    "reset_seed": 4159213639,
+    "task": "Find me home office furniture sets for dining room, living room with color: brown | black, and item shape: round, and size: 7 ft 8 in, and price lower than 80.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 27,
+    "batch": 24,
+    "worker_seed": 1027,
+    "reset_seed": 3084811144,
+    "task": "Find me dermatologist tested foot, hand & nail care for sensitive skin, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 28,
+    "batch": 24,
+    "worker_seed": 1028,
+    "reset_seed": 3483794126,
+    "task": "Find me loose fit, day comfort, hand wash women's tops, tees & blouses with short sleeve, polyester spandex for teen girls with color: a2-green, and size: x-large, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 29,
+    "batch": 24,
+    "worker_seed": 1029,
+    "reset_seed": 91901366,
+    "task": "Find me eco friendly throw blankets with fleece throw with color: cartoon2goo8633, and size: 49x59in, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 30,
+    "batch": 24,
+    "worker_seed": 1030,
+    "reset_seed": 98472507,
+    "task": "Find me women's sandals with arch support, rubber outsole, rubber sole with color: black combi, and size: 6.5 wide, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 31,
+    "batch": 24,
+    "worker_seed": 1031,
+    "reset_seed": 1139822817,
+    "task": "Find me quick drying, moisture wicking women's activewear with long sleeve with color: c-navy blue, and size: large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 32,
+    "batch": 24,
+    "worker_seed": 1032,
+    "reset_seed": 2818469400,
+    "task": "Find me quick drying, moisture wicking women's activewear with long sleeve with color: b-purple-thumbhole, and size: medium, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 33,
+    "batch": 24,
+    "worker_seed": 1033,
+    "reset_seed": 3079965918,
+    "task": "Find me home office furniture sets for dining room, living room with color: navy | red, and item shape: round, and size: 7 ft 9 in x 10 ft 8 in, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 34,
+    "batch": 24,
+    "worker_seed": 1034,
+    "reset_seed": 843389693,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: bright aqua, and size: xx-large tall, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 35,
+    "batch": 24,
+    "worker_seed": 1035,
+    "reset_seed": 52930676,
+    "task": "Find me anti perspirant, cruelty free deodorants & antiperspirants with scent: woody scent, and size: 1.7 ounce (pack of 1), and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 36,
+    "batch": 24,
+    "worker_seed": 1036,
+    "reset_seed": 919453092,
+    "task": "Find me slim fit, loose fit men's tuxedo shirts with long sleeve, short sleeve, contrast color, classic fit for teen girls with color: b-bk2, and size: small, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 37,
+    "batch": 24,
+    "worker_seed": 1037,
+    "reset_seed": 2827346681,
+    "task": "Find me wash cold, machine wash men's shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: cranberry, and fit type: men, and size: x-small, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 38,
+    "batch": 24,
+    "worker_seed": 1038,
+    "reset_seed": 4280884944,
+    "task": "Find me slim fit women's jumpsuits, rompers & overalls with long sleeve for daily wear with color: yellow, and size: medium, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 39,
+    "batch": 24,
+    "worker_seed": 1039,
+    "reset_seed": 2767508753,
+    "task": "Find me men's loafers & slip-ons with rubber outsole, rubber sole with color: yellow, and size: 7, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 40,
+    "batch": 24,
+    "worker_seed": 1040,
+    "reset_seed": 4091112665,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: coral sands, and size: 2x, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 41,
+    "batch": 24,
+    "worker_seed": 1041,
+    "reset_seed": 1889296207,
+    "task": "Find me home office furniture sets for dining room, living room with color: taupe, and item shape: runner, and size: 7 ft 9 in x 10 ft 8 in, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 42,
+    "batch": 24,
+    "worker_seed": 1042,
+    "reset_seed": 3229202892,
+    "task": "Find me pendants and chandeliers with pendant light for living room, dining room, and price lower than 190.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 43,
+    "batch": 24,
+    "worker_seed": 1043,
+    "reset_seed": 1558963371,
+    "task": "Find me easy install, compatible apple wearable technology, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 44,
+    "batch": 24,
+    "worker_seed": 1044,
+    "reset_seed": 2890031104,
+    "task": "Find me high quality bathing accessories for dry hair with color: pink light blue, and size: 26 inch x 10 inch, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 45,
+    "batch": 24,
+    "worker_seed": 1045,
+    "reset_seed": 3822874466,
+    "task": "Find me men's boots with lace closure, rubber outsole, rubber sole with color: black, and size: 10.5, and price lower than 170.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 46,
+    "batch": 24,
+    "worker_seed": 1046,
+    "reset_seed": 3200409739,
+    "task": "Find me wash cold, machine wash women's suiting & blazers with button closure, polyester spandex, long sleeve with color: navy, and size: xx-large, and price lower than 80.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 47,
+    "batch": 24,
+    "worker_seed": 1047,
+    "reset_seed": 2062033428,
+    "task": "Find me wall mounted decorative mirrors for living room with size: 40x40cm | 15.7x15.7in, and price lower than 130.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 48,
+    "batch": 24,
+    "worker_seed": 1048,
+    "reset_seed": 2178632213,
+    "task": "Find me sconces with clear glass, glass shade, vanity light, light fixture for living room, dining room with color: 1-light-gd, and size: 1-pack, and price lower than 130.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 49,
+    "batch": 24,
+    "worker_seed": 1049,
+    "reset_seed": 2894195663,
+    "task": "Find me women's pumps with closed toe, rubber sole with color: red black, and size: 10.5, and price lower than 80.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 50,
+    "batch": 24,
+    "worker_seed": 1050,
+    "reset_seed": 3051721289,
+    "task": "Find me officially licensed, machine wash men's t-shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: silver, and fit type: youth, and size: large, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 51,
+    "batch": 24,
+    "worker_seed": 1051,
+    "reset_seed": 3022929649,
+    "task": "Find me machine wash men's tuxedo shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: heather grey, and fit type: men, and size: 4t, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 52,
+    "batch": 24,
+    "worker_seed": 1052,
+    "reset_seed": 307499321,
+    "task": "Find me gluten free, protein serving pantry staples with flavor name: sesame seeds, and size: 4.25 ounce (pack of 12), and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 53,
+    "batch": 24,
+    "worker_seed": 1053,
+    "reset_seed": 2997815336,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: purple, and fit type: women, and size: small, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 54,
+    "batch": 24,
+    "worker_seed": 1054,
+    "reset_seed": 43288333,
+    "task": "Find me wash cold, machine wash men's shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: olive, and fit type: women, and size: large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 55,
+    "batch": 24,
+    "worker_seed": 1055,
+    "reset_seed": 2080514302,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: kelly green, and fit type: women, and size: small, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 56,
+    "batch": 24,
+    "worker_seed": 1056,
+    "reset_seed": 4046702818,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: dark heather, and fit type: women, and size: small, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 57,
+    "batch": 24,
+    "worker_seed": 1057,
+    "reset_seed": 3502963819,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: kelly green, and fit type: youth, and size: 3x-large, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 58,
+    "batch": 24,
+    "worker_seed": 1058,
+    "reset_seed": 2852703109,
+    "task": "Find me quick drying, moisture wicking women's activewear with long sleeve with color: a-white-thumbhole, and size: small, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 59,
+    "batch": 24,
+    "worker_seed": 1059,
+    "reset_seed": 839722039,
+    "task": "Find me men's shorts with drawstring closure, elastic waist for gym workout with color: #2 light grey, and size: 38, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 60,
+    "batch": 24,
+    "worker_seed": 1060,
+    "reset_seed": 3320264013,
+    "task": "Find me slip resistant, non slip men's loafers & slip-ons with rubber outsole, rubber sole with color: black2070, and size: 8.5, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 61,
+    "batch": 24,
+    "worker_seed": 1061,
+    "reset_seed": 726983704,
+    "task": "Find me mid century, easy clean bar stools with faux leather, solid wood with size: 26 inch, and price lower than 120.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 62,
+    "batch": 24,
+    "worker_seed": 1062,
+    "reset_seed": 845833332,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: baby blue, and fit type: youth, and size: 3x-large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 63,
+    "batch": 24,
+    "worker_seed": 1063,
+    "reset_seed": 332774192,
+    "task": "Find me officially licensed, machine wash men's t-shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: pink, and fit type: youth, and size: medium, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 64,
+    "batch": 24,
+    "worker_seed": 1064,
+    "reset_seed": 3374750987,
+    "task": "Find me home office furniture sets for dining room, living room with color: brown | black, and item shape: rectangular, and size: 7 ft 8 in, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 65,
+    "batch": 24,
+    "worker_seed": 1065,
+    "reset_seed": 3014652965,
+    "task": "Find me machine wash, moisture wicking men's t-shirts & tanks with polyester spandex, long sleeve with color: red | blue, and size: medium, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 66,
+    "batch": 24,
+    "worker_seed": 1066,
+    "reset_seed": 1483756100,
+    "task": "Find me gluten free, protein serving pantry staples with flavor name: original almond, and size: 4.25 ounce (pack of 6), and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 67,
+    "batch": 24,
+    "worker_seed": 1067,
+    "reset_seed": 218175125,
+    "task": "Find me loose fit, slim fit men's shorts with short sleeve, contrast color, regular fit, drawstring waist for gym workout with color: light blue, and size: large, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 68,
+    "batch": 24,
+    "worker_seed": 1068,
+    "reset_seed": 2089953536,
+    "task": "Find me loose fit, day comfort, hand wash women's tops, tees & blouses with short sleeve, polyester spandex for teen girls with color: a1-blue, and size: x-large, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 69,
+    "batch": 24,
+    "worker_seed": 1069,
+    "reset_seed": 947900237,
+    "task": "Find me non slip men's outdoor shoes with rubber sole, comfortable fit, unique design with size: 8, and price lower than 140.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 70,
+    "batch": 24,
+    "worker_seed": 1070,
+    "reset_seed": 1265387901,
+    "task": "Find me non slip desks for living room with color: christmasgoo6658, and size: 15.7x23.6in+15.7x47.2in, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 71,
+    "batch": 24,
+    "worker_seed": 1071,
+    "reset_seed": 926206187,
+    "task": "Find me open toe, slip resistant women's work & safety footwear with arch support, high heel, ankle strap, memory foam with color: black, and size: 8.5, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 72,
+    "batch": 24,
+    "worker_seed": 1072,
+    "reset_seed": 3943445860,
+    "task": "Find me wash cold, machine wash men's shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: olive, and fit type: men, and size: 4t, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 73,
+    "batch": 24,
+    "worker_seed": 1073,
+    "reset_seed": 1364786937,
+    "task": "Find me slip resistant, non slip men's loafers & slip-ons with rubber outsole, rubber sole with color: black137, and size: 8, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 74,
+    "batch": 24,
+    "worker_seed": 1074,
+    "reset_seed": 4272748338,
+    "task": "Find me machine washable window coverings for living room with color: white, and size: 52\"w x 45\"l, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 75,
+    "batch": 24,
+    "worker_seed": 1075,
+    "reset_seed": 1115432453,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: barolo, and size: 4x, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 76,
+    "batch": 24,
+    "worker_seed": 1076,
+    "reset_seed": 1523063182,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: tidal green, and size: xx-large, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 77,
+    "batch": 24,
+    "worker_seed": 1077,
+    "reset_seed": 4104092359,
+    "task": "Find me men's shorts with drawstring closure, elastic waist for gym workout with color: #2 army green, and size: 36, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 78,
+    "batch": 24,
+    "worker_seed": 1078,
+    "reset_seed": 4023258027,
+    "task": "Find me super soft decorative pillows for living room with color: light grey, and size: 18''x18'', and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 79,
+    "batch": 24,
+    "worker_seed": 1079,
+    "reset_seed": 2386235973,
+    "task": "Find me tv stands with exquisite workmanship for living room with size: ivory, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 80,
+    "batch": 24,
+    "worker_seed": 1080,
+    "reset_seed": 2520576936,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: melon berry, and size: 1x, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 81,
+    "batch": 24,
+    "worker_seed": 1081,
+    "reset_seed": 2064369770,
+    "task": "Find me machine wash men's tuxedo shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: heather blue, and fit type: men, and size: x-large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 82,
+    "batch": 24,
+    "worker_seed": 1082,
+    "reset_seed": 1903459917,
+    "task": "Find me men's t-shirts & tanks with short sleeve, fashion design, long sleeve, button closure with color: c-yellow, and size: 5x-large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 83,
+    "batch": 24,
+    "worker_seed": 1083,
+    "reset_seed": 851279087,
+    "task": "Find me women's sweaters with relaxed fit, long sleeve with color: white, and size: xx-large, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 84,
+    "batch": 24,
+    "worker_seed": 1084,
+    "reset_seed": 2652411651,
+    "task": "Find me slim fit, machine wash men's casual button-down shirts with button closure, long sleeve with color: white, and size: xx-large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 85,
+    "batch": 24,
+    "worker_seed": 1085,
+    "reset_seed": 2302831830,
+    "task": "Find me machine wash men's t-shirts with long sleeve with color: fish, and size: x-large, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 86,
+    "batch": 24,
+    "worker_seed": 1086,
+    "reset_seed": 198067974,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: dark heather, and fit type: women, and size: 4t, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 87,
+    "batch": 24,
+    "worker_seed": 1087,
+    "reset_seed": 427001920,
+    "task": "Find me loose fit women's tops, tees & blouses with short sleeve, long sleeve with color: a4-blue, and size: xx-large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 88,
+    "batch": 24,
+    "worker_seed": 1088,
+    "reset_seed": 3146241146,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: royal blue, and fit type: women, and size: large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 89,
+    "batch": 24,
+    "worker_seed": 1089,
+    "reset_seed": 4097172183,
+    "task": "Find me machine wash men's t-shirts with long sleeve with color: big game field camo, and size: 3x-large big tall, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 90,
+    "batch": 24,
+    "worker_seed": 1090,
+    "reset_seed": 2349692302,
+    "task": "Find me loose fit, slim fit men's tuxedo shirts with long sleeve, short sleeve, polyester cotton, elastic waist, regular fit for gym workout with color: c-blue, and size: medium, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 91,
+    "batch": 24,
+    "worker_seed": 1091,
+    "reset_seed": 3673573338,
+    "task": "Find me machine wash men's t-shirts with long sleeve with color: country, and size: 3x-large big, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 92,
+    "batch": 24,
+    "worker_seed": 1092,
+    "reset_seed": 1988752951,
+    "task": "Find me men's t-shirts & tanks with short sleeve, fashion design, long sleeve, button closure with color: black, and size: small, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 93,
+    "batch": 24,
+    "worker_seed": 1093,
+    "reset_seed": 3330140530,
+    "task": "Find me men's shorts with drawstring closure, elastic waist for gym workout with color: #2 army green, and size: 32, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 94,
+    "batch": 24,
+    "worker_seed": 1094,
+    "reset_seed": 3847010525,
+    "task": "Find me eco friendly throw blankets with fleece throw with color: christmasgoo2799, and size: 59x79in, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 95,
+    "batch": 24,
+    "worker_seed": 1095,
+    "reset_seed": 2520990325,
+    "task": "Find me hand wash women's sweaters with long sleeve, stretch fabric, polyester spandex for teen girls, daily wear with color: xnj-tshirt327-green, and size: small, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 96,
+    "batch": 24,
+    "worker_seed": 1096,
+    "reset_seed": 1854038689,
+    "task": "Find me high quality hair extensions, wigs & accessories for hair loss with size: 16 inch, and price lower than 100.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 97,
+    "batch": 24,
+    "worker_seed": 1097,
+    "reset_seed": 1747622614,
+    "task": "Find me slip resistant, non slip men's loafers & slip-ons with rubber outsole, rubber sole with color: r.brown2070, and size: 11.5, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 98,
+    "batch": 24,
+    "worker_seed": 1098,
+    "reset_seed": 3610410835,
+    "task": "Find me machine wash women's swimsuits & cover ups with tummy control, high waist with color: black, and size: large, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 99,
+    "batch": 24,
+    "worker_seed": 1099,
+    "reset_seed": 554729098,
+    "task": "Find me quick drying, moisture wicking women's activewear with long sleeve with color: c-green, and size: small, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 100,
+    "batch": 24,
+    "worker_seed": 1100,
+    "reset_seed": 2677296265,
+    "task": "Find me women's sandals with arch support, rubber outsole, rubber sole with color: navy combi, and size: 6, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 101,
+    "batch": 24,
+    "worker_seed": 1101,
+    "reset_seed": 98764022,
+    "task": "Find me slip resistant, non slip men's loafers & slip-ons with rubber outsole, rubber sole with color: r.brown137, and size: 14, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 102,
+    "batch": 24,
+    "worker_seed": 1102,
+    "reset_seed": 4102828859,
+    "task": "Find me soy free, plant based, dairy free, non gmo, gluten free wasabi peas with artificial flavors with flavor: 3-flavor variety, and size: 2-2.3 ounce (pack of 6), and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 103,
+    "batch": 24,
+    "worker_seed": 1103,
+    "reset_seed": 4290652611,
+    "task": "Find me machine wash men's tuxedo shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: heather grey, and fit type: men, and size: medium, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 104,
+    "batch": 24,
+    "worker_seed": 1104,
+    "reset_seed": 3749334565,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: kelly green, and fit type: youth, and size: medium, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 105,
+    "batch": 24,
+    "worker_seed": 1105,
+    "reset_seed": 3955048370,
+    "task": "Find me water resistant hair cutting tools for beauty salon, hair styling with color: artsy (snap button closure), and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 106,
+    "batch": 24,
+    "worker_seed": 1106,
+    "reset_seed": 1341433861,
+    "task": "Find me loose fit women's tops, tees & blouses with short sleeve, long sleeve with color: d1-blue, and size: medium, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 107,
+    "batch": 24,
+    "worker_seed": 1107,
+    "reset_seed": 3868157977,
+    "task": "Find me machine wash men's t-shirts with long sleeve with color: charcoal heather, and size: 3x-large big, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 108,
+    "batch": 24,
+    "worker_seed": 1108,
+    "reset_seed": 402553558,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: pale coral red, and size: xx-large, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 109,
+    "batch": 24,
+    "worker_seed": 1109,
+    "reset_seed": 1987858660,
+    "task": "Find me butt lifting, machine washable, hand wash men's shorts with short sleeve, elastic waistband with color: khaki, and size: 3x, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 110,
+    "batch": 24,
+    "worker_seed": 1110,
+    "reset_seed": 3941330716,
+    "task": "Find me quick drying, moisture wicking women's activewear with long sleeve with color: b-purple-thumbhole, and size: xx-large, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 111,
+    "batch": 24,
+    "worker_seed": 1111,
+    "reset_seed": 39792124,
+    "task": "Find me home office furniture sets for dining room, living room with color: navy | red, and item shape: rectangular, and size: 5 ft 2 in x 7 ft 4 in, and price lower than 80.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 112,
+    "batch": 24,
+    "worker_seed": 1112,
+    "reset_seed": 1811429542,
+    "task": "Find me hand wash women's sweaters with long sleeve, stretch fabric, polyester spandex for teen girls, daily wear with color: xnj-tshirt330-blue, and size: medium, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 113,
+    "batch": 24,
+    "worker_seed": 1113,
+    "reset_seed": 863967939,
+    "task": "Find me machine wash men's t-shirts with long sleeve with color: mossy oak coyote, and size: xx-large, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 114,
+    "batch": 24,
+    "worker_seed": 1114,
+    "reset_seed": 385571680,
+    "task": "Find me eco friendly throw blankets with fleece throw with color: christmasgoo1747, and size: 59x79in, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 115,
+    "batch": 24,
+    "worker_seed": 1115,
+    "reset_seed": 3378813378,
+    "task": "Find me machine wash men's shorts with drawstring closure for tumble dry with color: wine, and size: small, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 116,
+    "batch": 24,
+    "worker_seed": 1116,
+    "reset_seed": 16524662,
+    "task": "Find me slim fit, loose fit men's tuxedo shirts with long sleeve, short sleeve, contrast color, classic fit for teen girls with color: a-bk3, and size: 5x-large, and price lower than 40.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 117,
+    "batch": 24,
+    "worker_seed": 1117,
+    "reset_seed": 171947290,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: deep anchor heather, and size: xx-large tall, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 118,
+    "batch": 24,
+    "worker_seed": 1118,
+    "reset_seed": 2893546616,
+    "task": "Find me open toe, non slip women's pumps with high heel, ankle strap, arch support, rubber sole with size: 6, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 119,
+    "batch": 24,
+    "worker_seed": 1119,
+    "reset_seed": 3152554246,
+    "task": "Find me machine wash men's pants with relaxed fit with color: grey, and size: 32w x 32l, and price lower than 70.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 120,
+    "batch": 24,
+    "worker_seed": 1120,
+    "reset_seed": 982937215,
+    "task": "Find me machine wash men's pants with relaxed fit with color: grey, and size: 44w x 30l, and price lower than 80.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 121,
+    "batch": 24,
+    "worker_seed": 1121,
+    "reset_seed": 3072573590,
+    "task": "Find me machine wash men's dress shirts with polyester heathers, heathers cotton, cotton heather with fit type: youth, and size: 3t, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 122,
+    "batch": 24,
+    "worker_seed": 1122,
+    "reset_seed": 1986666573,
+    "task": "Find me loose fit, day comfort, hand wash women's tops, tees & blouses with short sleeve, polyester spandex for teen girls with color: b17-black, and size: small, and price lower than 30.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 123,
+    "batch": 24,
+    "worker_seed": 1123,
+    "reset_seed": 2864803940,
+    "task": "Find me men's shorts with drawstring closure, elastic waist for gym workout with color: #2 black, and size: 34, and price lower than 50.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 124,
+    "batch": 24,
+    "worker_seed": 1124,
+    "reset_seed": 1669575699,
+    "task": "Find me machine wash men's dress shirts with cotton spandex, classic fit, short sleeve with color: zest, and size: x-large tall, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 125,
+    "batch": 24,
+    "worker_seed": 1125,
+    "reset_seed": 3935090352,
+    "task": "Find me tongue cleaners for oral hygiene, fresh breath with color: yellow, and price lower than 60.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 126,
+    "batch": 24,
+    "worker_seed": 1126,
+    "reset_seed": 3894838638,
+    "task": "Find me slim fit men's suits & sport coats with button closure, classic fit with color: fuchsia, and size: small, and price lower than 90.00 dollars",
+    "split": "test"
+  },
+  {
+    "draw": 127,
+    "batch": 24,
+    "worker_seed": 1127,
+    "reset_seed": 3934634662,
+    "task": "Find me officially licensed, machine wash men's t-shirts with polyester heathers, heathers cotton, cotton heather, needle sleeve, classic fit with color: heather grey, and fit type: women, and size: x-small, and price lower than 50.00 dollars",
+    "split": "test"
+  }
+]

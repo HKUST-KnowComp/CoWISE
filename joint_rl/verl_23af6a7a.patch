@@ -1,0 +1,158 @@
+--- a/experimental/agent_loop/agent_loop.py
++++ b/experimental/agent_loop/agent_loop.py
+@@ -661,7 +661,13 @@
+                 data_config=DictConfigWrap(self.config.data),
+                 tools=ToolListWrap(self.tools),
+             )
+-            output: AgentLoopOutput = await agent_loop.run(sampling_params, **kwargs)
++            # CoWISE agent loops need the rollout step/sample metadata to reproduce
++            # the original environment RNG schedule.  Forward it without replacing
++            # AgentLoopWorker methods, so Ray workers share the registry populated
++            # from agent_loop_config_path above.
++            output: AgentLoopOutput = await agent_loop.run(
++                sampling_params, _verl_trajectory=trajectory, **kwargs
++            )
+             return await self._agent_loop_postprocess(output, trajectory["validate"], **kwargs)
+ 
+     def _pad_token_ids(
+--- a/utils/tensordict_utils.py
++++ b/utils/tensordict_utils.py
+@@ -177,9 +177,9 @@
+     offsets = torch.zeros(len(tensors) + 1, dtype=torch.long, device=values.device)
+     torch.cumsum(lengths, dim=0, out=offsets[1:])
+ 
+-    nested_tensor = torch.nested.nested_tensor_from_jagged(values=values, offsets=offsets)
+-    nested_tensor._ragged_idx = ragged_idx
+-    return nested_tensor
++    return torch.nested.nested_tensor_from_jagged(
++        values=values, offsets=offsets, jagged_dim=ragged_idx
++    )
+ 
+ 
+ def concat_nested_tensors(tensors: list[torch.Tensor]) -> torch.Tensor:
+@@ -908,11 +908,30 @@
+ 
+ 
+ def maybe_fix_3d_position_ids(data: TensorDict):
+-    # note for tensordict with pickle/unpickle. nested tensor in tensordict after consolidate and pickle/unpickle
+-    # will incur indexing error for ragged tensor. This only happens when using 3D position ids in VLMs.
+-    # This is likely a bug in tensordict. As a workaround, we manually set _ragged_index.
+-    if "position_ids" in data.keys() and data["position_ids"].dim() == 3 and data["position_ids"].is_nested:
+-        data["position_ids"]._ragged_idx = 2
++    """Normalize mRoPE to [batch, axes, ragged sequence] without changing values.
++
++    Equal-length rows may be serialized with the axes dimension marked jagged.
++    Merely changing _ragged_idx then misinterprets/truncates their sequences.
++    Rebuild both the storage layout and its metadata instead.
++    """
++    if "position_ids" not in data.keys():
++        return
++    nt = data["position_ids"]
++    if nt.dim() != 3 or not nt.is_nested:
++        return
++    values, offsets = nt.values(), nt.offsets()
++    end = int(offsets[-1])
++    if values.shape[1] == end:
++        # Sequence-concatenated storage, including stale metadata after pickle.
++        data["position_ids"] = torch.nested.nested_tensor_from_jagged(
++            values=values, offsets=offsets, jagged_dim=2
++        )
++    elif values.shape[0] == end:
++        # Axis-concatenated storage: recover each complete [axes, sequence] row.
++        rows = list(values.split(offsets.diff().tolist(), dim=0))
++        data["position_ids"] = nested_tensor_from_tensor_list(rows, ragged_idx=2)
++    else:
++        raise ValueError("Invalid nested position_ids storage and offsets")
+ 
+ 
+ def list_of_dict_to_tensordict(list_of_dicts: list[dict[str, Any]]) -> TensorDict:
+--- a/workers/rollout/vllm_rollout/bucketed_weight_transfer.py
++++ b/workers/rollout/vllm_rollout/bucketed_weight_transfer.py
+@@ -45,9 +45,9 @@
+ def rebuild_ipc(handle: tuple[Callable, tuple], device_id: int | None = None) -> torch.Tensor:
+     func, args = handle
+     list_args = list(args)
+-    if device_id is not None:
+-        # the key is to change device id to the current device id
+-        # in case two processes have different CUDA_VISIBLE_DEVICES
++    if device_id is not None and len(list_args) > 6:
++        # CUDA tensor reductions carry the device id at index 6. CPU and
++        # other rebuild handles are shorter and do not need device remapping.
+         list_args[6] = device_id
+     buffer = func(*list_args)
+     return buffer
+--- a/workers/rollout/vllm_rollout/utils.py
++++ b/workers/rollout/vllm_rollout/utils.py
+@@ -409,19 +409,21 @@
+     def _get_zmq_handle(self) -> str:
+         """Get ZMQ handle for communication.
+ 
+-        Uses Ray job id + replica_rank + rollout-local rank to match the sender
+-        side and avoid cross-job collisions on shared hosts.
++        Uses the launcher-provided weight-sync run id + replica_rank +
++        rollout-local rank to match the sender side and avoid cross-cluster
++        collisions on shared hosts. Ray job ids alone are not sufficient because
++        independent local Ray clusters both normally start at job id 01000000.
+         In PD mode, each engine actor's local ranks start at 0; the optional
+         VERL_ZMQ_BASE_TRAINER_RANK offset maps them back to trainer ranks.
+         """
+         replica_rank = os.environ.get("VERL_REPLICA_RANK", "0")
+-        job_id = os.environ.get("VERL_RAY_JOB_ID", "0")
++        run_id = os.environ.get("VERL_WEIGHT_SYNC_RUN_ID") or os.environ.get("VERL_RAY_JOB_ID", "0")
+         vllm_config = getattr(self.model_runner, "vllm_config", None)
+         parallel_config = getattr(vllm_config, "parallel_config", None)
+         local_rank = _resolve_vllm_weight_sync_local_rank(self.local_rank, parallel_config)
+         trainer_rank_base = os.environ.get("VERL_ZMQ_BASE_TRAINER_RANK")
+         trainer_rank = int(trainer_rank_base) + local_rank if trainer_rank_base is not None else local_rank
+-        return f"ipc:///tmp/rl-colocate-zmq-{job_id}-replica-{replica_rank}-rank-{trainer_rank}.sock"
++        return f"ipc:///tmp/rl-colocate-zmq-{run_id}-replica-{replica_rank}-rank-{trainer_rank}.sock"
+ 
+     def update_verl_delta_weights(self, update_info: dict) -> None:
+         """Add this worker's IPC endpoint and forward the delta update to vLLM."""
+--- a/workers/rollout/vllm_rollout/vllm_async_server.py
++++ b/workers/rollout/vllm_rollout/vllm_async_server.py
+@@ -1331,6 +1331,12 @@
+             env_vars = {
+                 **{var: "1" for var in get_platform().ray_noset_envvars()},
+                 **get_platform().rollout_env_vars(),
++                # Ray job ids repeat across independent local Ray clusters.
++                # Forward the launcher namespace explicitly so colocated jobs
++                # cannot share vLLM weight-sync IPC sockets.
++                "VERL_WEIGHT_SYNC_RUN_ID": os.environ.get(
++                    "VERL_WEIGHT_SYNC_RUN_ID", str(ray.get_runtime_context().get_job_id())
++                ),
+             }
+ 
+             server = self.server_class.options(
+--- a/workers/rollout/vllm_rollout/vllm_pd_replica.py
++++ b/workers/rollout/vllm_rollout/vllm_pd_replica.py
+@@ -280,6 +280,9 @@
+             "MC_TCP_ENABLE_CONNECTION_POOL": os.environ.get("MC_TCP_ENABLE_CONNECTION_POOL", "1"),
+             "VERL_ZMQ_BASE_TRAINER_RANK": str(zmq_base_trainer_rank),
+             "VERL_RAY_JOB_ID": ray.get_runtime_context().get_job_id(),
++            "VERL_WEIGHT_SYNC_RUN_ID": os.environ.get(
++                "VERL_WEIGHT_SYNC_RUN_ID", str(ray.get_runtime_context().get_job_id())
++            ),
+         }
+ 
+         return self.server_class.options(
+--- a/workers/rollout/vllm_rollout/vllm_rollout.py
++++ b/workers/rollout/vllm_rollout/vllm_rollout.py
+@@ -133,12 +133,12 @@
+         # when CUDA_VISIBLE_DEVICES differs between processes (common on ROCm/AMD).
+         # Must use node-local rank (not rollout_rank) so it matches vLLM worker's
+         # local_rank on every node. Include replica_rank to avoid collisions when
+-        # multiple replicas share a node, and the Ray job id so two independent
+-        # verl jobs on the same host (or a new run after a crashed one with a
+-        # stale socket file) cannot collide on the shared /tmp namespace.
++        # multiple replicas share a node. Ray job ids are only unique inside one
++        # Ray cluster (two local clusters both normally start at 01000000), so a
++        # launcher-provided run id must take precedence for cross-cluster isolation.
+         local_rank = self.rollout_rank % local_world_size
+-        job_id = ray.get_runtime_context().get_job_id()
+-        self.zmq_handle = f"ipc:///tmp/rl-colocate-zmq-{job_id}-replica-{self.replica_rank}-rank-{local_rank}.sock"
++        run_id = os.environ.get("VERL_WEIGHT_SYNC_RUN_ID") or str(ray.get_runtime_context().get_job_id())
++        self.zmq_handle = f"ipc:///tmp/rl-colocate-zmq-{run_id}-replica-{self.replica_rank}-rank-{local_rank}.sock"
+ 
+         self.use_shm = not is_support_ipc()
+         self._delta_weight_transfer_engine_initialized = False

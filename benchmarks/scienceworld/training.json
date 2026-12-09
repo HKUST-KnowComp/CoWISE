@@ -1,0 +1,60 @@
+{
+  "qwen25": {
+    "benchmark": "scienceworld",
+    "model_family": "qwen2.5",
+    "seed": 0,
+    "wm_failure_policy": "error_feedback",
+    "max_revisions": 3,
+    "environment": {
+      "parser_mode": "robust",
+      "max_input_tokens": 2048
+    },
+    "agent": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "max_tokens": 1024,
+      "max_input_tokens": 31744,
+      "timeout": 300,
+      "retries": 3
+    },
+    "world_model": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "max_tokens": 1024,
+      "max_input_tokens": 31744,
+      "timeout": 300,
+      "retries": 3
+    }
+  },
+  "qwen35": {
+    "benchmark": "scienceworld",
+    "model_family": "qwen3.5",
+    "seed": 0,
+    "wm_failure_policy": "error_feedback",
+    "max_revisions": 3,
+    "environment": {
+      "parser_mode": "robust",
+      "max_input_tokens": 2048
+    },
+    "agent": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "max_tokens": 1024,
+      "max_input_tokens": 31744,
+      "timeout": 300,
+      "retries": 3
+    },
+    "world_model": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "max_tokens": 1024,
+      "max_input_tokens": 31744,
+      "timeout": 300,
+      "retries": 3
+    }
+  }
+}

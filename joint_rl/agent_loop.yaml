@@ -1,0 +1,2 @@
+- name: cowise_joint_rl
+  _target_: joint_rl.agent_loop.JointAgentLoop

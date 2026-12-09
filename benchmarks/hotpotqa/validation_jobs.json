@@ -1,0 +1,3074 @@
+[
+  {
+    "split": "validation",
+    "id": "dev_6152",
+    "question": "What is the name of the American author, songwriter, educator, lawyer, diplomat, civil rights activist and husband to Grace Nail Johnson who was the first African American executive secretary of the National Association for the Advancement of Colored People (NAACP)?",
+    "answer": "James Weldon Johnson"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4499",
+    "question": "Which member of Odd Future also had a guest appearance on the album too Cozy?",
+    "answer": "Frank Ocean"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2601",
+    "question": "What channels was the cartoon that Nicholas Boshier developed with Anthony MacFarlane and Jarod Green broadcast on?",
+    "answer": "ABC1 and ABC2"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5822",
+    "question": "What relationship did Gordon Banks have to the person who killed American recording artist Marvin Gaye?",
+    "answer": "brother-in-law"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3652",
+    "question": "Are Roger Waters and Tom Johnston both musicians?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7149",
+    "question": "Where were the brothers from that manufactured the balloon in which François Laurent d'Arlandes andJean-François Pilâtre de Rozier made the first manned free balloon flight?",
+    "answer": "Annonay, in Ardèche"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3841",
+    "question": "Are Jiujiang, Guangdong and Ruzhou located in the same Chinese district?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1914",
+    "question": "Did the the Battle of Stones River occur before the Battle of Saipan?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3813",
+    "question": "The Sanders-Brown Center on Aging was funded by a grant from a businessman known for what restaurant chain?",
+    "answer": "Kentucky Fried Chicken (KFC)"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3349",
+    "question": "Is Velvetpark or Shape magazine written more for a lesbian and queer-identified female readership?",
+    "answer": "Velvetpark"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6002",
+    "question": "When was the king that started coin production in Copenhagen born?",
+    "answer": "2 February 1455"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2985",
+    "question": "Which film industry would have films in which Ilya Khrzhanovsky would be the director?",
+    "answer": "The cinema of Russia"
+  },
+  {
+    "split": "validation",
+    "id": "dev_568",
+    "question": "Rex Riot is known for a remix of the Kanye West song that was from which album?",
+    "answer": "My Beautiful Dark Twisted Fantasy"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6496",
+    "question": "Who was the opponent of the Republican of Indenosia when Nugroho Notosusanto served as a member of the Student Army?",
+    "answer": "the Dutch Empire"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2894",
+    "question": "In what year was the Commander of the second human spaceflight mission in the United States Apollo space program born?",
+    "answer": "1928"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1779",
+    "question": "The actor who plays the grown version of Emma Swan's son, from \"Once Upon a Time\", also plays what character in the television show \"The Walking Dead\"?",
+    "answer": "Gareth"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3323",
+    "question": "What Estonian composer whose music is partly inspired by Gregorian chant set the Latin text of the Magnificat canticle in 1989?",
+    "answer": "Arvo Pärt"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1869",
+    "question": "The channel that has interviewed players such as the forward for the French national team is on what platform?",
+    "answer": "YouTube"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6489",
+    "question": "What character did G.D. Spradlin's collaborator Marlon Brando portray in \"On the Waterfront\"?",
+    "answer": "Terry Malloy"
+  },
+  {
+    "split": "validation",
+    "id": "dev_315",
+    "question": "\"Ew!\" is a song by a television host born where?",
+    "answer": "Bay Ridge, Brooklyn"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3085",
+    "question": "John Rhys-Davies played General Pushkin in the Bond Film that starred whom as James Bond?",
+    "answer": "Timothy Dalton"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4591",
+    "question": "What was the first film scored by the man who composed the soundtrack for Udhayam NH4?",
+    "answer": "Veyyil"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4296",
+    "question": "The 43d Air Mobility Operations Group is stationed at which largest military installation?",
+    "answer": "Fort Bragg"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1798",
+    "question": "Who was considered more iconic, Charlie Chaplin or Bruce Bilson?",
+    "answer": "Charles Spencer \"Charlie\" Chaplin"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6316",
+    "question": "What is the population of the birth city of Daniela Scalia?",
+    "answer": "265,000"
+  },
+  {
+    "split": "validation",
+    "id": "dev_362",
+    "question": "The 37th Disney animated feature film Tarzan features You'll be in my heart by which artist?",
+    "answer": "Phil Collins"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6620",
+    "question": "Who was the American congressman whose actions led to a CIA program to arm Jihadi warriors in Afghanistan in the 1980's?",
+    "answer": "Charlie Wilson"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1189",
+    "question": "Of the two men who ousted Mussolini which one was born in 1871?",
+    "answer": "Marshal Pietro Badoglio"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5673",
+    "question": "how many films has the director of \"Girl 6\" produced since 1983?",
+    "answer": "over 35 films"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4171",
+    "question": "Who did a new permanent member on the fourteenth season of  So You Think You Can Dance play in High School Musical?",
+    "answer": "Gabriella Montez"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3825",
+    "question": "Were Will Durant and Margaret Mitchell both philosophical writers?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1161",
+    "question": "What is the former name of the team that Tom Shearn was supposed to start for?",
+    "answer": "Louisville RiverBats"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2661",
+    "question": "What was the 2010 population of the town where Bennett Hill Farm is located?",
+    "answer": "8,648"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1780",
+    "question": "When was the rock band to which Pre-Creedence name was changed active?",
+    "answer": "1960s and early 1970s"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7214",
+    "question": "Is Ashland, New Hampshire or Plymouth Regional High School located near the Scribner-Fellows State Forest?",
+    "answer": "Ashland is home to Scribner-Fellows State Forest"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2042",
+    "question": "Emily Beecham is best known for her role in a televsion series whose second season premiered on what date?",
+    "answer": "March 19, 2017"
+  },
+  {
+    "split": "validation",
+    "id": "dev_26",
+    "question": "The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",
+    "answer": "1838"
+  },
+  {
+    "split": "validation",
+    "id": "dev_24",
+    "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?",
+    "answer": "World's Best Goalkeeper"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1089",
+    "question": "Me and You and Everyone We Know was directed by an artist who also directed what 2011 film?",
+    "answer": "The Future"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7163",
+    "question": "Japanese Weekend School of New York has offices in the entertainment complex in what section of New Rochelle?",
+    "answer": "Downtown"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3641",
+    "question": "Nicholas Pinnock stars as Jason Backland in a series direccted by who ?",
+    "answer": "Hans Rosenfeldt"
+  },
+  {
+    "split": "validation",
+    "id": "dev_628",
+    "question": "What year was the American healthy lifestyle magazine, in which Georgia Rickard contributed, started?",
+    "answer": "1950"
+  },
+  {
+    "split": "validation",
+    "id": "dev_972",
+    "question": "In what city did Jennifer Paige Chambers appear with the creator of the characters Jiminy Glick and Ed Grimley?",
+    "answer": "Los Angeles"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2677",
+    "question": "Qazi is a Kashmiri singer that won \"Fame Gurukul\" along with a singer born where?",
+    "answer": "Kolkata"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5372",
+    "question": "From which phrase the name of the place where Hazina Towers is under construction?",
+    "answer": "Maasai phrase"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6254",
+    "question": "The Atik Valide Mosque and Valens Aqueduct are found in what country?",
+    "answer": "Turkey"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1019",
+    "question": "Are both Aloinopsis and Eriogonum ice plants?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5301",
+    "question": "Which city in Missouri is the Route 66 State Park closest to travel from, St.Louis or Eureka?",
+    "answer": "Eureka"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7160",
+    "question": "George E. Blake was born in Yorkshire, England, formerly known as what?",
+    "answer": "County of York"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5141",
+    "question": "Who was a higher ranked tennis player: Paola Suárez or Michael Venus?",
+    "answer": "Paola Suárez"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2743",
+    "question": "Which one of the Long Island Herald newspaper chain serves a village in Nassau County, New York with a population of 6,483?",
+    "answer": "The Nassau Herald"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3069",
+    "question": "Mr. Wilson's Cabinet of Wonder: Pronged Ants, Horned Humans, Mice on Toast, and Other Marvels of Jurassic Technology is a book about a museum that is located in which city ?",
+    "answer": "Los Angeles"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3723",
+    "question": "Do the University of Florida and University of Texas System combine to have both a 2000 acre campus and over 216,000 students?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3729",
+    "question": "What is the real name of the free jazz drummer on the album \"Center of the World\"?",
+    "answer": "Raymond Patterson"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2380",
+    "question": "Arizona State Route 51 (SR 51) is named after a Native American woman belonging to what tribe?",
+    "answer": "Hopi"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2011",
+    "question": "What is the birth name of the woman that \"A Woman Called Moses\" is based on?",
+    "answer": "Araminta Ross"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2445",
+    "question": "The King of Hollywood starred in what 1932 American pre-Code dram film?",
+    "answer": "Strange Interlude"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3896",
+    "question": "The name of the Japanese rock band T-Bolan was inspired by the name of an English rock band formed in what year?",
+    "answer": "1967"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1814",
+    "question": "What year was the Argentine singer and actor who both directed and starred in El Tio Disparate born?",
+    "answer": "1942"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6474",
+    "question": "What footballer beat out a German professional footballer despite his 18 clean sheets?",
+    "answer": "Kurányi"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1172",
+    "question": "What casino in Las Vegas which is now operated by MGM Resorts International was developed by William G. Bennett?",
+    "answer": "Excalibur Hotel and Casino"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4511",
+    "question": "What Danish sports club based in Copenhagen  did striker Søren Lindsted start his career at?",
+    "answer": "Søren Lindsted"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3894",
+    "question": "Are both Alabama Slammer and Yorsh non alcoholic drinks?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6921",
+    "question": "What was the budget of the prequel to Beyond Skyline?",
+    "answer": "$10–20 million"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2786",
+    "question": "What instrument of war was only used by the President of the United States who was born in Lamar, Missouri?",
+    "answer": "nuclear weapons"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2497",
+    "question": "Which team featured in both the 2012 and 2011 Cops del Rey Finals ?",
+    "answer": "Barcelona"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4323",
+    "question": "What is the character's name for which Anna Leonidovna Kovalchuk won a prize in the legal festival \"Law and Society\"?",
+    "answer": "Chief Detective Maria Shvetsova"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5021",
+    "question": "What is the British acceptation of the type of sedan the Maruti Suzuki Dzire is?",
+    "answer": "small family car"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1046",
+    "question": "Heinrich Scholz was a peer of what English computer scientist, mathematician, logician, cryptanalyst, philosopher and theoretical biologist?",
+    "answer": "Alan Mathison Turing"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4784",
+    "question": "What defines Downers Grove as a thriller?",
+    "answer": "by the moods they elicit"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1504",
+    "question": "Where is the city that Ingrida Ardišauskaitė was born in located in Lithuania?",
+    "answer": "a city in north-east Lithuania."
+  },
+  {
+    "split": "validation",
+    "id": "dev_137",
+    "question": "During Siege of Bharatpur, which Commander-in-Chief of Ireland and Commander-in-Chief of India contributed to the storming of the castle?",
+    "answer": "Lord Combermere"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6812",
+    "question": "Who was a species of Alerce tree native to the Andes mountains named after?",
+    "answer": "Robert FitzRoy"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5562",
+    "question": "In what year was the son of Max Weinreich born?",
+    "answer": "1926"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1198",
+    "question": "How many times has the author of Negotiating with the Dead been shortlisted for the Booker Prize ?",
+    "answer": "five times"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1107",
+    "question": "Where was the university at which  Barrie Ciliberti was a professor located?",
+    "answer": "Prince George's County, Maryland"
+  },
+  {
+    "split": "validation",
+    "id": "dev_730",
+    "question": "Which WWE wrestler who performs on the Smackdown brand has his initials as part of the team \"Rated-RKO?",
+    "answer": "Randy Orton"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3134",
+    "question": "Knockout song was from which album of Lil Wayne on Cash Money Records ?",
+    "answer": "Rebirth"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5790",
+    "question": "Does MedStar Washington Hospital Center or Children's National Medical Center have more beds?",
+    "answer": "MedStar Washington Hospital Center"
+  },
+  {
+    "split": "validation",
+    "id": "dev_707",
+    "question": "Which movie was released first, 'Mean Girls' or the remake of 'April Fool's Day'?",
+    "answer": "Mean Girls"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5830",
+    "question": "Disturbia is a 2007 movie that stars what American actor who starred in the Disney Channel series Even Stevens?",
+    "answer": "Shia Saide LaBeouf"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5045",
+    "question": "How many films did the star of Tum Milo Toh Sahi appear in?",
+    "answer": "110"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5302",
+    "question": "What is the name for plastic water-filled barriers that you might find along the MacArthur Road highway in Pennsylvania?",
+    "answer": "Jersey barrier"
+  },
+  {
+    "split": "validation",
+    "id": "dev_202",
+    "question": "Who designed the hotel that held the IFBB professional bodybuilding competition in September 1991?",
+    "answer": "architect Michael Graves"
+  },
+  {
+    "split": "validation",
+    "id": "dev_164",
+    "question": "Who did the Star and Dagger bass player marry?",
+    "answer": "Sean Yseult."
+  },
+  {
+    "split": "validation",
+    "id": "dev_6036",
+    "question": "What Australian Electoral Division in New South Wales created in 1906 covers suburbs like Alexandria?",
+    "answer": "Division of Cook"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1120",
+    "question": "How many rooms does that largest single hotel within the United States that is owned by MGM Resorts International?",
+    "answer": "5,124 rooms"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5479",
+    "question": "What was the name of the person that was interviewed and later written about by John G. Neihardt?",
+    "answer": "Black Elk"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6144",
+    "question": "In which language is the notable song by Suresh Peters from \"Gentleman \"?",
+    "answer": "Tamil"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4048",
+    "question": "This high school located in the Bronzeville neighborhood was named after a settler who was arrested by who?",
+    "answer": "the British military"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1852",
+    "question": "What did Felix Salten originally title his most famous work?",
+    "answer": "Bambi: Eine Lebensgeschichte aus dem Walde"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2839",
+    "question": "The Tanjong Pagar Centre replaced which tower finished in 1986 as the tallest building in Singapore?",
+    "answer": "One Raffles Place"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2942",
+    "question": "If You Ever Get Lonely was covered by what Lyric Street Records-affiliated band?",
+    "answer": "Love and Theft"
+  },
+  {
+    "split": "validation",
+    "id": "dev_337",
+    "question": "Did Franki Valli sing with Hellogoodbye or The Four Seasons?",
+    "answer": "The Four Seasons"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6464",
+    "question": "Bordan Tkachuk was the former CEO of which company, which provides IT products?",
+    "answer": "Viglen"
+  },
+  {
+    "split": "validation",
+    "id": "dev_199",
+    "question": "Considered the strongest recorded tropical cyclone, which cyclone had a film made about it in 2007?",
+    "answer": "1999 Odisha cyclone"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2602",
+    "question": "Which adpotive brothers were co-emperors of Rome during the Nerva-Antonine dynasty?",
+    "answer": "Lucius Verus, Marcus Aurelius"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7212",
+    "question": "When did the husband of William Roper bornj who was also the father of  Margaret Roper?",
+    "answer": "7 February 14786"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1671",
+    "question": "Norman Buckley is associated with a family drama for what cable network, formerly known as ABC Family?",
+    "answer": "Freeform"
+  },
+  {
+    "split": "validation",
+    "id": "dev_755",
+    "question": "Which album came out first, \"Paper Trail\" or \"If Tomorrow Comes...\"?",
+    "answer": "Paper Trail"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4061",
+    "question": "Meghan Strange is an American actress and voice actress, known for her role as Robin on what American animated television series produced for Disney Channel?",
+    "answer": "Sofia the First"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3788",
+    "question": "Thomas Maclellan of Bombie was Provost of what town, as well as constructing MacLellan's Castle in the center of that town?",
+    "answer": "Kirkcudbright, southwest Scotland"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1083",
+    "question": "What is the current position held by the Nathan Sharansky's co-author of the book The Case for Democracy?",
+    "answer": "Israeli Ambassador"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5104",
+    "question": "What was Alexander Glazunov doing when he started composing Symphony No. 9 in D minor?",
+    "answer": "He served as director of the Saint Petersburg Conservatory"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2423",
+    "question": "A series of ministerial meetings and agreements between European countries and includes The Swedish higher education system is called what?",
+    "answer": "Bologna Process"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1707",
+    "question": "Rob is an American sitcom that starred what American actress who was best known for portraying Yolanda Saldivar in the film Selena?",
+    "answer": "Guadalupe \"Lupe\" Ontiveros"
+  },
+  {
+    "split": "validation",
+    "id": "dev_990",
+    "question": "What former president of ABC television is a high ranking officer in the same company as Christine Mccarthy?",
+    "answer": "Robert A. Iger"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1273",
+    "question": "Which Istanbul mosque is unique for retaining a Baroque style of architecture, the Bayezid II Mosque or the Nusretiye Mosque?",
+    "answer": "Nusretiye Mosque"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4983",
+    "question": "What role did Kim Dong-wook play in the 2012 South Korean historical film directed by Kim Dae-seung?",
+    "answer": "an obsessed and tormented king"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5174",
+    "question": "Louis, Count of Armagnac has a descendant that includes which final king of Italy?",
+    "answer": "Umberto II"
+  },
+  {
+    "split": "validation",
+    "id": "dev_852",
+    "question": "When did the character on Grey's Anatomy, played by the same actor who portrayed Rev James Lawson in \"Lee Daniel's The Butler\", debut?",
+    "answer": "season six, episode 5, \"Invasion\""
+  },
+  {
+    "split": "validation",
+    "id": "dev_6220",
+    "question": "Which of the 2017-18 Cheshire League divisions is Ashton Town Association Football Club currently a member?",
+    "answer": "Premier Division"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5267",
+    "question": "Alex Haley wrote what novel about a man that was born in 1750?",
+    "answer": "Roots: The Saga of an American Family"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2281",
+    "question": "Who is the American singer-songwriter, who won an award for Best Female Video at the 2009 MTV Video Music Awards, and wrote a song for the 'AT&T Team USA Soundtrack'?",
+    "answer": "Taylor Swift"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2452",
+    "question": "Are Ballota and Myosotis both evergreens?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6338",
+    "question": "When did the author of \"Computing Machinery and Intelligence\" die?",
+    "answer": "1954"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6173",
+    "question": "Were both Ernst Messerschmid and Reinhold Ewald ESA astronauts?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6367",
+    "question": "Are Ari Up and Boz Burrell both guitarists?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3417",
+    "question": "Which sports station was the host of The Late Show, prior to Damien Fahey, an anchor for?",
+    "answer": "ESPN"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1079",
+    "question": "How many venues was in the complex at which Night of Joy was held?",
+    "answer": "9 venues"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1394",
+    "question": "Who was the producer of the 1994 American animated epic musical film which Mel Shaw animated?",
+    "answer": "Don Hahn"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1822",
+    "question": "Who was the vizier of Ebla after one who had served king Ishar Damu for 17 years?",
+    "answer": "Ibrium"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7402",
+    "question": "Are Billy and Barak both breeds of scenthound? (Barak is also known as a Bosnian Coarse-haired Hound)?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2434",
+    "question": "who starred in the English-language Danish experimental horror film  which  Lars von Triers received award for?",
+    "answer": "Willem Dafoe"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7327",
+    "question": "Which country is the firm that owns Babycham located?",
+    "answer": "Australia"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7172",
+    "question": "The most principle species of plants which requires an ericaceous type of compost can have what effect on its surroundings because of the way it takes up cations?",
+    "answer": "Peat moss can also acidify its surroundings by taking up cations"
+  },
+  {
+    "split": "validation",
+    "id": "dev_363",
+    "question": "What type of media does J. T. Petty and Outlast have in common?",
+    "answer": "video game"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4675",
+    "question": "What was the position in the United States Army of the Lieutenant general that Confederate General Robert E. Lee surrendered to?",
+    "answer": "Commanding General"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2227",
+    "question": "Matt Doheny lost his primary race to what current youngest woman ever elected to Congress?",
+    "answer": "Elise Stefanik"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6332",
+    "question": "Who conducted the negotiations  with the owners and the longest serving commandant of Auschwitz concentration and extermination camp?",
+    "answer": "Rudolf Höss"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1037",
+    "question": "William McGrath was a loyalist from Northern Ireland, and was known for opposing what?",
+    "answer": "united Ireland"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4427",
+    "question": "Are Mike Bryan and Ray Ruffels both tennis players?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2381",
+    "question": "Approximately what percent male is the student body of the University for which the Ouachita Baptist Tigers football program is the intercollegiate American football team?",
+    "answer": "45%"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2079",
+    "question": "What is the name of the town linked by rail to Kendal, named after a lake of the same name?",
+    "answer": "Windermere, Cumbria"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1402",
+    "question": "What award did the actor in Tales from the Crypt win?",
+    "answer": "BAFTA TV Award Best Actor"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3039",
+    "question": "Which Equerry to a British monarch was married to a Marchioness Camden?",
+    "answer": "Peter Wooldridge Townsend"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4317",
+    "question": "The largest lake in New Hampshire sits how many vertical feet lower than Lake Kanasatka?",
+    "answer": "nine vertical feet"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3985",
+    "question": "Who was born first, Sarah Jacobson or Arthur Hiller?",
+    "answer": "Arthur Hiller"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2797",
+    "question": "I Am... Yours was the first residency show by Beyonce held at what hotel in Las Vegas connected to Wynn?",
+    "answer": "Encore Las Vegas"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3373",
+    "question": "Arthur Noss was a gunner for the commader during which two European theatre battles in WWII?",
+    "answer": "Battle of Britain and the Battle of Malta"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3977",
+    "question": "Which professional baseball player was born in 1984 and played as a rookie for the Los Angeles Dogers in 2007?",
+    "answer": "Matthew Ryan Kemp"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1326",
+    "question": "What is the occupation of the father of the actor that plays Will Graham on teh series \"Hannibal\"?",
+    "answer": "Philosophy professor"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2627",
+    "question": "Which feature film was released earlier, One Magic Christmas or Muppet Treasure Island?",
+    "answer": "One Magic Christmas"
+  },
+  {
+    "split": "validation",
+    "id": "dev_394",
+    "question": "Who wrote The Devils, and was an eninent English theater, opera and film director?",
+    "answer": "Peter Hall"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6650",
+    "question": "BMW X5 is a mid-size version that was produced alongside which newer model, produced in 2009?",
+    "answer": "BMW X6"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3053",
+    "question": "Which band My Darkest Days or Human Drama had only one constant member?",
+    "answer": "Human Drama"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5310",
+    "question": "How many times has the national team Joseph Raich Garriga played for in 1941 participated in FIFA World Cups?",
+    "answer": "14"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4611",
+    "question": "Löwenbräu and Bürgerbräukeller are both located where?",
+    "answer": "Germany"
+  },
+  {
+    "split": "validation",
+    "id": "dev_906",
+    "question": "Which band has more constant members, Lilys or Ratatat?",
+    "answer": "Ratatat"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1289",
+    "question": "Hamilton Evans \"Tony\" James is the COO and director of the largest alternative investment firm in what?",
+    "answer": "the world"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2913",
+    "question": "Which is the Birthplace of Sir Isaac Newton and has a neighboring village called Belvor?",
+    "answer": "Woolsthorpe"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3175",
+    "question": "The title Grigory Drozd lost in May 2016 was won by a boxer who made his acting debut in what film?",
+    "answer": "\"Creed\""
+  },
+  {
+    "split": "validation",
+    "id": "dev_7308",
+    "question": "Which \"Roseanne\" star is in Scream 2?",
+    "answer": "Laurie Metcalf"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1573",
+    "question": "The defending EFL Championship winner will qualify for which upcoming group stage if it wins all of its participating football tournaments?",
+    "answer": "2018–19 UEFA Europa League"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4568",
+    "question": "Are Harry Everett Smith and Vladimir Danilevich both from Russia?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1179",
+    "question": "What film did Lela Rochon based on a John Grisham novel?",
+    "answer": "The Chamber"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4678",
+    "question": "How many personnel does the Navy that had Gilliam-class atttack transports have on active duty?",
+    "answer": "322,421 personnel on active duty"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1132",
+    "question": "What vocalist and pianist was recorded by Modular Recordings?",
+    "answer": "Karen O"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3525",
+    "question": "Which Lithuanian-Canadian anthropologist, primatologist, conservationist, ethologist, and author was chosen by  Louis Leakey, along with Jane Goodall, Dian Fossey to study hominids in their natural environments?",
+    "answer": "Birutė Marija Filomena Galdikas"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1320",
+    "question": "Who was older, Andrew Preston or James Taylor?",
+    "answer": "James Taylor"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6221",
+    "question": "Where was Nexon who was composed by Adam Gubman located at?",
+    "answer": "South Korea"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3623",
+    "question": "Which rebellion did Sir John Wedderburn and Charles Edward Stuart fight for that ended with defeat at the Battle of Culloden?",
+    "answer": "the unsuccessful Jacobite uprising of 1745"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1682",
+    "question": "How many times has the team Jack McKeon managed won the World Series?",
+    "answer": "two World Series championships"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1520",
+    "question": "Vestfold and Telemark each border what other Norwegian county?",
+    "answer": "Buskerud"
+  },
+  {
+    "split": "validation",
+    "id": "dev_995",
+    "question": "Who is the author of the play that was adapted into a film and featured the orchestral arrangement Suite from Henry V?",
+    "answer": "William Shakespeare"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4045",
+    "question": "Have Jelena Janković and Marat Safin both played tennis professionally?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5277",
+    "question": "The Devonshire Club was named in honor of which British landowner and politician?",
+    "answer": "William Cavendish, 7th Duke of Devonshire"
+  },
+  {
+    "split": "validation",
+    "id": "dev_262",
+    "question": "What NIFL Premier Intermediate League team did Sean Connor play for?",
+    "answer": "Distillery"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4037",
+    "question": "What is another name for a forest which has the hamlet of Oakenclough on the edge of it?",
+    "answer": "\"Switzerland of England\""
+  },
+  {
+    "split": "validation",
+    "id": "dev_3898",
+    "question": "What bird of prey can be found around Brackendale?",
+    "answer": "The bald eagle"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2610",
+    "question": "How far from Buenos Aires is the birthplace of Ezequiel Lazaro?",
+    "answer": "about 700 km"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1271",
+    "question": "Which basketball club located in Alytus, Lithuania does Anatoly Kashirov play for?",
+    "answer": "BC Dzūkija"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2997",
+    "question": "What is the name of the physician who studied the cause of the 1854 Broad Street cholera outbreak in London, England?",
+    "answer": "John Snow"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4193",
+    "question": "Ferrari 360 was replaced by the sports car that debuted at what event?",
+    "answer": "2004 Paris Motor Show"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7334",
+    "question": "What dance competition television series features host and NFL reporter Erin Andrews?",
+    "answer": "Dancing with the Stars"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1209",
+    "question": "The Canadian Hot 100 is a music industry record chart in Canada for for a song that is released separately from what?",
+    "answer": "an album"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1549",
+    "question": "What is the nationality of the wrestler who sang on A Jingle with Jillian?",
+    "answer": "American"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1439",
+    "question": "Manchester, New Hampshire is a part of the Northeast megalopolis which included what other major cities?",
+    "answer": "Boston, Providence, Hartford, New York City, Philadelphia, Wilmington, Baltimore, and Washington, D.C."
+  },
+  {
+    "split": "validation",
+    "id": "dev_4453",
+    "question": "100 indviduals with the surname 'Preradovic' died at which concentration camp that straddled the southern border of the Hasburg Monarchy?",
+    "answer": "the Jasenovac concentration camp"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1676",
+    "question": "Which genus has the most number of species, Myrsine or Styrax?",
+    "answer": "Myrsine"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1160",
+    "question": "Kang Sung-yeon played Prince Yeonsan in a film that runs for how many minutes ?",
+    "answer": "119 minutes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1443",
+    "question": "Which 2008 American documentary film, Pond Hockey or I.O.U.S.A., delves into fiscal issues?",
+    "answer": "I.O.U.S.A."
+  },
+  {
+    "split": "validation",
+    "id": "dev_2117",
+    "question": "Q: Who was born first Richard Boleslawski or Herschell Gordon Lewis?",
+    "answer": "Richard Boleslawski"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7133",
+    "question": "From what state was the congressman who became Secretary of Defense and reportedly refused to promote Les Brownlee to Secretary of the Army because he was not a CEO?",
+    "answer": "Illinois"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5836",
+    "question": "The New York, Westchester and Boston Railway has a terminus at the New York city in what county?",
+    "answer": "Westchester"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3983",
+    "question": "Edmundas Malūkas was the former mayor of the lake resort how far west of the capital of Lithuania?",
+    "answer": "28 km"
+  },
+  {
+    "split": "validation",
+    "id": "dev_458",
+    "question": "What competition held in Kathmandu, Nepal did Julian Bolling compete in 1984?",
+    "answer": "1984 South Asian Games"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3052",
+    "question": "Are Denzel Washington and David Hewlett both actors?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2697",
+    "question": "What was the release year of the song which, according to Peter Viney, appeared on most subsequent live album and compilations?",
+    "answer": "1968"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6685",
+    "question": "Chun Woo-hee's notable films include a South Korean horror film about  a policeman who investigates a series of mysterious killings and what?",
+    "answer": "illnesses"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7175",
+    "question": "Who died more recently, Ferdinand Anton Ernst Porsche or Ferdinand Porsche?",
+    "answer": "Ferdinand Anton Ernst Porsche"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3571",
+    "question": "Which countries forces fought in The Battle of Hürtgen Forest which was covered in the shooter video game Darkest Hour: Europe '44-'45?",
+    "answer": "American and German"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3034",
+    "question": "What year did Francesca Caccini's father die?",
+    "answer": "1618"
+  },
+  {
+    "split": "validation",
+    "id": "dev_355",
+    "question": "Are Phlebodium and Pieris both species of ferns?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_762",
+    "question": "What Japanese Auto Manufacturer headquarted in Minato, Tokyo, Japan did Nissan aquire controlling interest in?",
+    "answer": "Mitsubishi"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1188",
+    "question": "What video game character did the voice actress in the animated film Alpha and Omega voice?",
+    "answer": "Kairi in the video game series \"Kingdom Hearts\"."
+  },
+  {
+    "split": "validation",
+    "id": "dev_5094",
+    "question": "What year was the essay which Henry Louis Gates and Cornel West criticized in their book, \"The Future of the Race\" first published?",
+    "answer": "1903"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3461",
+    "question": "The project that Jeder Rappen zählt is inspired by began in what year?",
+    "answer": "2004"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6180",
+    "question": "Are the mountains known as Trivor and The Crown both found in Asia?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_825",
+    "question": "Which genus has more species, Salvia or Arachis?",
+    "answer": "Salvia"
+  },
+  {
+    "split": "validation",
+    "id": "dev_790",
+    "question": "Beena Sarwar is the editor of a peace initiative sponsored by a newpaper based in what city?",
+    "answer": "Karachi, Pakistan"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4824",
+    "question": "Who won more academy awards,  Joseph L. Mankiewicz or Tony Kaye?",
+    "answer": "Joseph Leo Mankiewicz"
+  },
+  {
+    "split": "validation",
+    "id": "dev_261",
+    "question": "Patrick Kennedy is known for his collections of Irish  folktales from a province situated in which part of Ireland ?",
+    "answer": "the east of Ireland"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2097",
+    "question": "Which genus has more species in it, Othonna or Stangeria?",
+    "answer": "Othonna"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2069",
+    "question": "What man is linked to both Johnny Tremain and Magic Kingdom?",
+    "answer": "Walt Disney"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6239",
+    "question": "Which movie was Valeria Golino in that also stared Tom Cruise?",
+    "answer": "Rain Man"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7361",
+    "question": "How long was the career of the actor in The Skull?",
+    "answer": "70 years"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6374",
+    "question": "What is the nationality of the foreign born victim of Singapore's caning punishment before Oliver Fricker experienced the same?",
+    "answer": "American"
+  },
+  {
+    "split": "validation",
+    "id": "dev_430",
+    "question": "What team did the recipient of the 2007 Brownlow Medal play for?",
+    "answer": "Geelong Football Club"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2810",
+    "question": "My First Mister co-stars an actor who was best known for his role as what character on the TV series Roseanne?",
+    "answer": "Dan Conner"
+  },
+  {
+    "split": "validation",
+    "id": "dev_826",
+    "question": "Which reservation is located in Hill and Chouteau and named after the principal leader of the Montana Chippewa-Cree?",
+    "answer": "Rocky Boy's Indian Reservation"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3822",
+    "question": "How many students attend the Swiss University Philip Kraft has lectured at?",
+    "answer": "26,000"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2194",
+    "question": "The USS Daedalus was named after an exiled Athenian representative of artists from which culture?",
+    "answer": "Minoan civilization"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2431",
+    "question": "Which dog breed originates from a region farther east, the Lancashire Heeler or the Russian tracker?",
+    "answer": "Russian Tracker"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1689",
+    "question": "What school did the team, whose only sophomore starter went on to play eleven seasons with the Atlanta Falcons, represent in the 1963 college football season?",
+    "answer": "University of Texas at Austin"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1784",
+    "question": "Which continent are both magazines, Sayidaty and Closer published?",
+    "answer": "Europe"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7284",
+    "question": "TimeCamp enables what type of commercial documents from a seller to a buyer?",
+    "answer": "invoice"
+  },
+  {
+    "split": "validation",
+    "id": "dev_73",
+    "question": "What was the name of the 1996 loose adaptation of William Shakespeare's \"Romeo & Juliet\" written by James Gunn?",
+    "answer": "Tromeo and Juliet"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2977",
+    "question": "How did the name of Peter Gifford's rock band (1980-1987) come to be chosen?",
+    "answer": "drawing the name out of a hat"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5165",
+    "question": "Which university did one of the key figures in the American documentary film, released in 2015, directed by Malcolm Ingram, pay for, before being drafted 18th overall pick for the New Jersey Nets?",
+    "answer": "Stanford University"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1974",
+    "question": "The Order of th elithuanian Grand Duke Gediminas features one of the earliest symbols of Lithuania, that was used by the Lithuanian Republic as a minor state symbol during what period?",
+    "answer": "between World War I and World War II"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3811",
+    "question": "Which park is larger of the two, Doñana National Park or Timanfaya National Park?",
+    "answer": "Doñana National Park"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6610",
+    "question": "What is the main nickname of the professional association football club where Ewan Fenton spent thirteen seasons?",
+    "answer": "\"the Seasiders\""
+  },
+  {
+    "split": "validation",
+    "id": "dev_5717",
+    "question": "What is the name of the Kegeyli District in the Turkic language spoken in Karakalpakstan?",
+    "answer": "Kegeyli rayonı"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1572",
+    "question": "What company operates in Switzerland and is part of the name of an award Gene Hobbs won?",
+    "answer": "Rolex"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5695",
+    "question": "Step Up 2: The Streets is the sequel to the dance film directed by whom?",
+    "answer": "Anne Fletcher"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2510",
+    "question": "How much longer after Sambou Yatabaré was born did Werder Bremen get founded in the northwest German federal state Free Hanseatic City of Bremen?",
+    "answer": "1899"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4491",
+    "question": "Has Stefan Edberg won more events than  Édouard Roger-Vasselin?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6529",
+    "question": "What family are the genus' Sinofranchetia and Stauntonia from?",
+    "answer": "a genus of flowering plant in the Lardizabalaceae family"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4574",
+    "question": "What Cuban American baseball player was suspended in the new steroid policy of the 2005 Major League Baseball season?",
+    "answer": "Rafael Palmeiro Corrales"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2201",
+    "question": "Whitford Lodge once held a branch of the bank that later became which national bank?",
+    "answer": "TD Bank, N.A."
+  },
+  {
+    "split": "validation",
+    "id": "dev_3234",
+    "question": "Which musician or band is from further north, Matthew Good or Modern Baseball?",
+    "answer": "Matthew Good"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4513",
+    "question": "Dance and Laugh Amongst the Rotten is a studio Album by a band from which country ?",
+    "answer": "the Netherlands"
+  },
+  {
+    "split": "validation",
+    "id": "dev_451",
+    "question": "The 1st Virginia Regiment saw action at a battle that led to the departure of what Royal Governor?",
+    "answer": "Royal Governor Lord Dunmore"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5357",
+    "question": "The composer for the music in the film \"A Clockwork Orange\" was born in which state?",
+    "answer": "Rhode Island"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3303",
+    "question": "What song was created by the group consisting of Jeffrey Jey, Maurizio Lobina and Gabry Ponte and released on 15 January 1999?",
+    "answer": "Blue"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7139",
+    "question": "Palestine Brigade RAF was a response to which English soldier's request for an air formation?",
+    "answer": "Field Marshal Edmund Henry Hynman Allenby"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5146",
+    "question": "Taylor McNamara played college football at USC a football program that is currently a member of what Conference?",
+    "answer": "Big 12 Conference"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2138",
+    "question": "What is the approximate population of the town near which Forward Operating Base Gibraltar was located ?",
+    "answer": "approximately 14,000"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3453",
+    "question": "The Red Butte Creek oil spill occurre din a pipeline that was owned by what successor company to Standard Oil?",
+    "answer": "Chevron Corporation"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2951",
+    "question": "Who is known for composing  American Beauty: Original Motion Picture Score and many other film scores?",
+    "answer": "Thomas Montgomery Newman"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4298",
+    "question": "During what years did the railroad that had a station stop in Ringling, Montana operate?",
+    "answer": "from 1847 until 1980"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6975",
+    "question": "Les Patterson Saves the World was a comedy film starring the author of which autobiography?",
+    "answer": "My Gorgeous Life"
+  },
+  {
+    "split": "validation",
+    "id": "dev_278",
+    "question": "Meaning \"reddish water\" in Hawaiian, which location was Butch Van Artsdalen known for surfing 25-foot waves at?",
+    "answer": "Waimea Bay"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1835",
+    "question": "Dru Decaro is the lead guitarist for the RnB artist who began creating music at what age?",
+    "answer": "thirteen"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5523",
+    "question": "The bomber who carried out a Provisional Irish Republican Army (IRA) assassination attempt against the top tier of the British government in 1984 was born in what year?",
+    "answer": "1951"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6676",
+    "question": "Following The Simple Things a featurette directed by Burny Mattinson was produced, called what?",
+    "answer": "Mickey's Christmas Carol"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2606",
+    "question": "In what year was the writer of \"The Bet\" born?",
+    "answer": "1964"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6851",
+    "question": "Ella Purnell appeared in this 2014 film loosely based on what fairy tale?",
+    "answer": "\"Sleeping Beauty\""
+  },
+  {
+    "split": "validation",
+    "id": "dev_5307",
+    "question": "Which documentary is the oldest, The Private Life of Plants or Marx Reloaded?",
+    "answer": "The Private Life of Plants"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5576",
+    "question": "The Russian-British physicist who shared the Nobel Prize in Physics in 2010 has established a reserach center dedicated to continuing the work with graphene in what country?",
+    "answer": "Singapore"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2332",
+    "question": "Bandit was built in 1988 by which Japanese amusement ride company that built roller coasters, giant wheels, carousels, flumes, dark rides, sky cycles and other amusement rides?",
+    "answer": "TOGO company"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5489",
+    "question": "Which artist was Italian, Sergio Leone or Jon Paul Puno?",
+    "answer": "Sergio Leone"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4854",
+    "question": "Charles Scribner's Sons publishes the books of what author whose books cover subjects such as the Cold War, mathematics, politics, and economics, and global terrorism?",
+    "answer": "Donald Richard \"Don\" DeLillo"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6697",
+    "question": "In what city was the song \"Where is Love\" first staged and did Oliver Twist meet the Artful Dodger?",
+    "answer": "London"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3746",
+    "question": "Who was born first out of  Thomas Carr and Joyce Wieland?",
+    "answer": "Thomas Carr"
+  },
+  {
+    "split": "validation",
+    "id": "dev_471",
+    "question": "In what field does the firm at which Claudio Fernández-Aráoz was a currently a senior adviser offers services?",
+    "answer": "Executive Search, Board Consulting"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6137",
+    "question": "What novel about a murderer inspired Till Lindemann's music?",
+    "answer": "Perfume"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5274",
+    "question": "Which Outer Banks landmark and premiere BBQ restaurant has been featured in the magazine Southern Living?",
+    "answer": "Pigman's Bar-B-Que"
+  },
+  {
+    "split": "validation",
+    "id": "dev_492",
+    "question": "The actor who appeared on Charlotte's Shorts and Weeds was born in what year?",
+    "answer": "1966"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5273",
+    "question": "Are Euptelea and Muehlenbeckia both genuses?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4543",
+    "question": "What was the 2016 population of the city on the Bay Fundy which had an office of the Bank of British North America?",
+    "answer": "67,575"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5581",
+    "question": "Which Persian historical figure was an astronomer, Al-Karaji or Ahmad Nahavandi?",
+    "answer": "Ahmad"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5444",
+    "question": "Zamalek Sporting Club Centennial was a  friendly match against professional football club that plays in what?",
+    "answer": "La Liga"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3202",
+    "question": "JSOC was created on the recommendation of a colonel who served in the Malayan Emergency and what other war?",
+    "answer": "Vietnam War"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5230",
+    "question": "The 2013 Oregon Ducks football team was led by which former American football coach who is currently a college football analyst for Fox Sports?",
+    "answer": "Mark August Helfrich"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3837",
+    "question": "1995's \"Highest paid model\" according to Forbes played a what in the film \"Fair Game\"?",
+    "answer": "family law attorney"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1880",
+    "question": "The king deposed in the Glorious Revolution of 1688 was supported by the grandson of what Viscount Barnewall?",
+    "answer": "Nicholas Barnewall"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3101",
+    "question": "What Russian ballet choreographer restaged a play based on a Spanish novel by Miguel de Cervantes Saavedra?",
+    "answer": "Alexander Gorsky"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3792",
+    "question": "What are both Caleb Shomo and Brian Welch?",
+    "answer": "singer"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7312",
+    "question": "The revue Putting It Together was devised by Stephen Sondheim and what actress best known as Miss Marple?",
+    "answer": "Julia McKenzie"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5211",
+    "question": "Who would you be more worried about playing a chess game against, Marcel Duchamp or Jiang Wen?",
+    "answer": "Duchamp"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6378",
+    "question": "When was the  Argentine former footballer which  Dutch manager Ronald Koeman replaced in  2014–15 Southampton F.C. season born?",
+    "answer": "2 March 1972"
+  },
+  {
+    "split": "validation",
+    "id": "dev_87",
+    "question": "Where are Teide National Park and Garajonay National Park located?",
+    "answer": "Canary Islands, Spain"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1332",
+    "question": "Which member of The New Russian School was both a doctor and a chemist besides being a composer?",
+    "answer": "Alexander Porfiryevich Borodin"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2882",
+    "question": "In which year was this historic diner in Albany, New York built, which also was a filming location for major portions of Ironweed?",
+    "answer": "1941"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5433",
+    "question": "What are both Eleutherococcus and Amaryllis?",
+    "answer": "genus"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1895",
+    "question": "The Old Ones are more powerful than which of the mightiest Gods?",
+    "answer": "mightiest Gods in Palladium"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4417",
+    "question": "Did Billy Corgan's band The Smashing Pumpkins or Greek Fire originate in a more southern location?",
+    "answer": "Greek Fire"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1376",
+    "question": "Was 9/11: Press for Truth released prior to Chasing Coral?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6054",
+    "question": "Who is the fictional head of a British Secret Service division and for which a one-time missionary was the inspiration for?",
+    "answer": "Q"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1630",
+    "question": "What type of coat coloration do Colorpoint Shorthairs and Siamese share?",
+    "answer": "Point coloration"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5481",
+    "question": "Which was published first Polarity or The Farming Game?",
+    "answer": "The Farming Game"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2125",
+    "question": "Is the university that owns WCSU-FM historically black or white?",
+    "answer": "black"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3049",
+    "question": "The Combs–Hehl Bridge is a twin span single pier cantilever bridge carrying an intersate loop that encloses and area of over how many acres?",
+    "answer": "250,000"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5960",
+    "question": "Who starred in Love and other drugs and The Simpsons?",
+    "answer": "Henry Albert \"Hank\" Azaria"
+  },
+  {
+    "split": "validation",
+    "id": "dev_301",
+    "question": "What is the uppermost age range for the sort of fiction written by Alexander Gordon Smith?",
+    "answer": "early 20s"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5382",
+    "question": "Does the drink Quick Fuck have more layers than the drink Ti' Punch?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7156",
+    "question": "Dana White's Tuesday Night Contender Series premiers weekly on this subscription-based video streaming service owned by the Ultimate Fighting Championship?",
+    "answer": "UFC Fight Pass"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5865",
+    "question": "During what war were the Russia-United Kingdom relations in a state of rivalry after the abdication of Emperor Nicholas II?",
+    "answer": "the Cold War (1947–91)"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3609",
+    "question": "Are Even and Incubus known for their skill in classical music?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3180",
+    "question": "Which occupations did Ralph Smart and Trey Parker have in common?",
+    "answer": "producer, director, and writer"
+  },
+  {
+    "split": "validation",
+    "id": "dev_83",
+    "question": "Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?",
+    "answer": "Mondelez International, Inc."
+  },
+  {
+    "split": "validation",
+    "id": "dev_4538",
+    "question": "Which of the castle along the flow of River Fiddich  is a ruined castle near Dufftown in the Moray region of Scotland?",
+    "answer": "Balvenie Castle"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7118",
+    "question": "What film did the sound editor for a 2013 Hong Kong-Chinese martial arts drama film based on the life story of the Wing Chun grandmaster Ip Man win two Academy Awards for?",
+    "answer": "\"Hacksaw Ridge\""
+  },
+  {
+    "split": "validation",
+    "id": "dev_6805",
+    "question": "A man who played in the 1986 FIFA world cup played for what team during the 1982 Scottish League Cup Final?",
+    "answer": "Celtic"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5746",
+    "question": "What band has been around longer, Mazzy Star of Pendragon?",
+    "answer": "Pendragon"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5687",
+    "question": "Are Marilyn Manson and Joe Lynn Turner both American singer, songwriters?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4041",
+    "question": "What professional do both Marc Bolan and Ian MacKaye share?",
+    "answer": "musician"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1252",
+    "question": "What city is between Normanby le Wold and the A46 Junction between Lincoln and Grimsby?",
+    "answer": "Caistor is a town"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1727",
+    "question": "What movement is this music seen as that released Facta Loquuntur as their first full length album?",
+    "answer": "neo-völkisch"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3383",
+    "question": "In which city have Gary Ayres and Neil Craig both been head coach of the Crows?",
+    "answer": "Adelaide"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5668",
+    "question": "The original serialized story of the Bride of Re-Animator film was titled \"Herbert West–Reanimator\" and written by an American author who achieved posthumous fame through his influential works of what?",
+    "answer": "horror fiction"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2002",
+    "question": "Who wrote the jukebox musical depicting the recording session between the \"King of Rock and Roll\" and 3 other famous musicians?",
+    "answer": "Floyd Mutrux and Colin Escott"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6409",
+    "question": "WHAT WAS THE NAME OF THE BOOK MADE INTO THE 2015 SOUTH KOREAN CRIME THRILLER, THE DEAL, DIRECTED BY SON YONG-HO AND FEATURING SOUTH KOREAN ACTOR PARK SUNG-WOONG (BORN JANUARY 9, 1973) AS A SERIAL KILLER?",
+    "answer": "\"Murder Request\""
+  },
+  {
+    "split": "validation",
+    "id": "dev_6261",
+    "question": "Which star on the Mexican telenovela \"Amy, la niña de la mochila azul\" is also a singer, model, fashion designer, and recording artist?",
+    "answer": "Danna Paola"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5950",
+    "question": "\"Text Me Merry Christmas\" is a song performed by Kristen Bell and a group that originated at what univeristy?",
+    "answer": "Indiana University"
+  },
+  {
+    "split": "validation",
+    "id": "dev_521",
+    "question": "The Government of Canada, which is the federal administration of Canada, is involved in what scandal in the province of Quebec?",
+    "answer": "The sponsorship scandal"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4062",
+    "question": "Ashes in the Snow is a World War II drama based on a best-seller novel that was translated to how many languages ?",
+    "answer": "27 languages"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6401",
+    "question": "Who does the minister at The First Church of Springfield help make teaching evolution illegal?",
+    "answer": "Ned Flanders"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6785",
+    "question": "The founder of The Covenant, The Sword, and the Arm of the Lord is a close associate of what man responsible for the Oklahoma City bombing?",
+    "answer": "Timothy James McVeigh"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3844",
+    "question": "Additi Gupta is known for negative roles in the drama series that broadcasts on what country's Star Plus network?",
+    "answer": "Indian"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1740",
+    "question": "What plant has about 40 species native to Asia, Manglietia or Abronia?",
+    "answer": "Manglietia"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6874",
+    "question": "Are the bands Tiger Please and Black Rebel Motorcycle Club from the same country?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_771",
+    "question": "What is the name of this White House Cheif of Staff, born in 1950, who assumed the role at the same time as Elaine Duke became Secretary of Homeland Security?",
+    "answer": "John Francis Kelly"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1873",
+    "question": "Which band was formed first, Fitz and The Tantrums or The Contortionist?",
+    "answer": "The Contortionist"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1896",
+    "question": "What scientist as well as a practising Roman Cathloic described the electronic voice phenomena as typically brief, usually the length of a work or short phrase?",
+    "answer": "Konstantīns Raudive"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4069",
+    "question": "Mount Austin Barracks is located near the Peak Tram terminus at what mountain that is also known as Mount Austin?",
+    "answer": "Victoria Peak"
+  },
+  {
+    "split": "validation",
+    "id": "dev_633",
+    "question": "What Australian beer is a British style pale ale whose label features a character conceived in 1926?",
+    "answer": "Ballarat Bitter is a 4.9% (abv) Australian beer"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1619",
+    "question": "Where's Officer Tuba? is a comedy film that stars which Hong Kong-based actress?",
+    "answer": "Joey Wong Cho-Yee"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1043",
+    "question": "The House of Hanover held the British throne until after Victoria's death, when it was past to the dynasty that ruled which duchy?",
+    "answer": "Ernestine"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3707",
+    "question": "What is the city in which Bauerfield International Ariport is based out of?",
+    "answer": "Port Vila"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7231",
+    "question": "What did  the man who  led Sweden to military supremacy during the Thirty Years' War found in 1623?",
+    "answer": "court in Åbo"
+  },
+  {
+    "split": "validation",
+    "id": "dev_616",
+    "question": "The term Moneybomb was coined by Trevor Lyman to describe a massive online donation drive on behalf of a presidential candidate that was the first chairman of what PAC?",
+    "answer": "Citizens for a Sound Economy"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6289",
+    "question": "Which southern Georgia city features the Blazers college athletic teams?",
+    "answer": "Valdosta"
+  },
+  {
+    "split": "validation",
+    "id": "dev_425",
+    "question": "Las Vegas Festival Grounds is north of the hotel that is owned by which company?",
+    "answer": "MGM Resorts International"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6364",
+    "question": "Carlo Buccirosso had a role in a movie that premiered at what film festival?",
+    "answer": "Cannes Film Festival"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4744",
+    "question": "Both Bo Diddley and The Yardbirds played which common genre of music during their careers?",
+    "answer": "rock and roll"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3941",
+    "question": "Whiich genus has more species, Dracula or Pistacia?",
+    "answer": "Dracula"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2258",
+    "question": "What was the nationality of the \"Lonely Hearts Killers\"?",
+    "answer": "American"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1845",
+    "question": "Which writer had a longer lifespan, Ann-Marie MacDonald or Michel Butor?",
+    "answer": "Michel Butor"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4354",
+    "question": "Be Quick '28  football club is locayed in what province?",
+    "answer": "Overijssel"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5869",
+    "question": "The Shrewsbury & Newport Canals Trust promotes the restoration of what navigable canal in England?",
+    "answer": "Shropshire Union Canal"
+  },
+  {
+    "split": "validation",
+    "id": "dev_410",
+    "question": "Which has the larger population, Shanghai or Hanggin Rear Banner?",
+    "answer": "Shanghai"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1838",
+    "question": "Who was the director of the 2007 American fantasy comedy film in which the actor best known for playing Michael Scott on the the American version of \"The Office\" starred?",
+    "answer": "Tom Shadyac"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7335",
+    "question": "Which TV series, written by the creators of Robocalypse, is set in Bikini Bottom?",
+    "answer": "SpongeBob SquarePants"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6461",
+    "question": "Which 2009 animated film is from Japan, Summer Wars or The Secret of Kells?",
+    "answer": "Summer Wars"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7246",
+    "question": "Which sport has been played at the BayArena in Leverkusen, Germany, since 1958?",
+    "answer": "football"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7106",
+    "question": "Which professional footballer played for Kadji Sports Academy as a youth and went on to be the most decorated African player of all time?",
+    "answer": "Samuel Eto'o Fils"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1615",
+    "question": "How are Ceephax Acid Crew  and Squarepusher's music similar?",
+    "answer": "drum and bass electronic musician"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6430",
+    "question": "Which American BMX rider hosted a show that spun off from \"Real World\" and \"Road Rules\"?",
+    "answer": "T. J. Lavin"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6228",
+    "question": "Viking: The Ultimate Obstacle Course was a game show that aired in Europe with the British presenter who was an Olympic participant in what sport?",
+    "answer": "bobsledder"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3922",
+    "question": "What were the nations after 1722 that composed a culture that was extensively studied by William N. Fenton?",
+    "answer": "Mohawk, Onondaga, Oneida, Cayuga, Seneca, and Tuscarora"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3653",
+    "question": "Which part of Handel's Messiah covers the birth of a child who, according to the gospels of Luke and Matthew, was born in Bethlehem?",
+    "answer": "Part I"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6839",
+    "question": "Are Grant Nicholas and Danny Shirley both American singers?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6200",
+    "question": "Which breed of dog has origins outside of the United States, Old German Shepherd Dog or Black Mouth Cur?",
+    "answer": "Old German Shepherd Dog"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3111",
+    "question": "What was Rosario Dawson of Josie and the Pussycats film debut?",
+    "answer": "She made her film debut in the 1995 teen drama \"Kids\"."
+  },
+  {
+    "split": "validation",
+    "id": "dev_5979",
+    "question": "Dan Hurley is the brother of which head coach of Arizona State's men's basketball team?",
+    "answer": "Robert Matthew Hurley"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2315",
+    "question": "The Dressing Point massacre occurred 2 years after which important document was passed in Mexican Texas?",
+    "answer": "1824 Constitution of Mexico"
+  },
+  {
+    "split": "validation",
+    "id": "dev_610",
+    "question": "Are both Parodia and Thalictrum flowering plants?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_192",
+    "question": "Georges-Henri Bousquet translated the work of a historian who is of what heritage?",
+    "answer": "North African Arab"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6047",
+    "question": "Which  princess of French origin did Conrad IV of Germany married to?",
+    "answer": "Isabella II"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6241",
+    "question": "In which city is a football club that uses Gabriel Barbosa?",
+    "answer": "Milan"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3374",
+    "question": "Which genus has more species, Lantana or Silybum?",
+    "answer": "Lantana"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4347",
+    "question": "in 1992 Spengler Cup all matches were played at the home arena of what professional Swiss ice hockey club?",
+    "answer": "HC Davos"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1463",
+    "question": "Maryland Jockey Club operates a race track in the largest municipality in which Maryland county?",
+    "answer": "Prince George's County"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5970",
+    "question": "When was the group formed whose Japanese debut EP/ video album is called Nobody for Everybody ?",
+    "answer": "2006"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4318",
+    "question": "What types of activities occur in both the Bennington and Bridgewater Triangles?",
+    "answer": "alleged paranormal phenomena"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1893",
+    "question": "Are Alek Keshishian and Kirk Kerkorian both Armenian-American?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4187",
+    "question": "In which province is the city located that is the birthplace of Ed Wubbe?",
+    "answer": "North Holland"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4788",
+    "question": "Which tennis player is older, Emilio Sánchez or Andrei Olhovskiy?",
+    "answer": "Emilio Ángel Sánchez Vicario"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5880",
+    "question": "What Guatemalan Latin pop singer and songwriter  and writer of \"El amor es un fantasma\" shared a stage with Cristian Sáez Valdés Castro?",
+    "answer": "Shery"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6290",
+    "question": "Which became a Cathedral first St Chad's Cathedral, Birmingham or Chelmsford Cathedral?",
+    "answer": "Metropolitan Cathedral Church and Basilica of Saint Chad"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2822",
+    "question": "Notable works of Bailee Madison includes a 2011 American Romantic comedy film that was directed by Dennis Dugan, and written by Allan Loeb and who?",
+    "answer": "Timothy Dowling"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5327",
+    "question": "What is the formal name for the sporting facility located in Coos County, New Hampshire?",
+    "answer": "Nansen Ski Jump"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6708",
+    "question": "The music magazine launched by Rob Stone and Jon Cohen that interviewed CupcakKe about her album Audacious in September was the first print publication to be released where?",
+    "answer": "on iTunes."
+  },
+  {
+    "split": "validation",
+    "id": "dev_5592",
+    "question": "The Pappas house is the largest of the Usonian Automatics built after a house located in what village?",
+    "answer": "Amberley Village"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6370",
+    "question": "What theme park was seen as a competitor for Ocean Park Hong Kong and opened in September 2005?",
+    "answer": "Hong Kong Disneyland"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4228",
+    "question": "Where is the group of islands named after Purdue University's professor of forest ecology from 1947 to 1973?",
+    "answer": "the northwest tip of Canisteo Peninsula in Amundsen Sea"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6380",
+    "question": "Vincas Kudirka is the author of both the music and lyrics of a national anthem which has how many words?",
+    "answer": "fifty-word"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1749",
+    "question": "Jamell Anderson plays for the basketball team from what city?",
+    "answer": "Ellesmere Port"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3150",
+    "question": "Are Danie Visser and Oliver Marach both Grand Slam tennis tournament winners at doubles?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_273",
+    "question": "on 16 January 1995 \"First Knight\" was being filmed at a studio located how far from Windsor ?",
+    "answer": "7 miles"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4642",
+    "question": "What type of building does Jim Bartels and ʻIolani Palace have in common?",
+    "answer": "museum"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5426",
+    "question": "What 2-year worldwide tour had a round stage and a band that performed a song never before performed live?",
+    "answer": "U2 360° Tour"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4059",
+    "question": "Which major Australian city is close to the Pelican Point Power Station on the Lefevre Peninsula?",
+    "answer": "Adelaide"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3744",
+    "question": "Which Russian professional ice hockey player, known as the Magic Man, was the final recipient of the NHL Plus-Minus Award?",
+    "answer": "Pavel Valerievich Datsyuk"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5550",
+    "question": "Tao Okamoto made her debut as the lead in the 2013 film featuring the character from what Comic company's line?",
+    "answer": "Marvel Comics"
+  },
+  {
+    "split": "validation",
+    "id": "dev_527",
+    "question": "What drum machine was introduced in 1989 and allowed 32 notes to be played simultaneously?",
+    "answer": "The R-8 Human Rhythm Composer"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2427",
+    "question": "Where is the headquarters for the advertising agency which is recognized for its work on a campaign for the founder of \"Complex\" magazine?",
+    "answer": "New York"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3821",
+    "question": "When did  former Yugoslav which  Patricia Hy-Boulais eventually lost to in  1992 US Open became US citizen?",
+    "answer": "in 1994"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2912",
+    "question": "Stoke Extinguisher is what type of musical recording that contains more tracks than a single, but is usually unqualified as an album or LP?",
+    "answer": "extended play"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5732",
+    "question": "Erik Wickberg was the general of an army linked to which religious sect ?",
+    "answer": "Protestant Christian"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6448",
+    "question": "In addition to Hyerim and the individual who left the group in January 2010 to pursue her academic career, who were the other two final members of the group Wonder Girls?",
+    "answer": "Yubin, Yeeun"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6362",
+    "question": "What is the birthdate of this Australian dramatic coloratura soprano, who taught Simon Gilbert?",
+    "answer": "7 November 192610"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5801",
+    "question": "Staten Island Summer, starred what actress who was a cast member of \"Saturday Night Live\"?",
+    "answer": "Cecily Strong"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1409",
+    "question": "What country of origin does André Holland and 42 have in common?",
+    "answer": "American"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3460",
+    "question": "The lead of the CBS series \"I Had Three Wives\" played what role in \"Godspell\"?",
+    "answer": "Jesus"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1924",
+    "question": "Where is Hawthornden Castle located relative to a castle 9 miles south of Edinburgh?",
+    "answer": "downstream"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1678",
+    "question": "The 2006 film Alien Autopsy promoted by Ant & Dec made it to which spot on the British box office chart?",
+    "answer": "no. 3"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5635",
+    "question": "Which was released first, Kolejka or Ghettopoly?",
+    "answer": "Ghettopoly"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5986",
+    "question": "Don Holmes played for the football club that is based in what eastern suburb of Perth?",
+    "answer": "Bassendean"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6371",
+    "question": "Which author wrote about a woman captured by the Symbionese Liberation Army?",
+    "answer": "Paul Avery"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5026",
+    "question": "What other teams played in the same division that Chad Clements played in?",
+    "answer": "Los Angeles Xtreme, San Francisco Demons and Memphis Maniax"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2167",
+    "question": "What chef is the owner of a Japanese restaurant in the Tribeca neighborhood and also owns two Bar Masas in New York and Nevada?",
+    "answer": "Masayoshi \"Masa\" Takayama"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3513",
+    "question": "The English chef known for his back-to-basics philosphy has a sister named what?",
+    "answer": "Sophy"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5659",
+    "question": "Wangaratta Wahine, an album featuring the work of an Australian Living Treasure, was recorded by what band?",
+    "answer": "The Captain Matchbox Whoopee Band"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4",
+    "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+    "answer": "Greenwich Village, New York City"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1075",
+    "question": "Van Andel Institute was founded in part by what American businessman, who was best known as co-founder of the Amway Corporation?",
+    "answer": "Jay Van Andel"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7072",
+    "question": "Who directed the film Leigha Kayleen Hancock is best known for?",
+    "answer": "Gary Ross"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3397",
+    "question": "What is the worth of the logo that appears alongside the \"Just Do It\" slogan?",
+    "answer": "$26 billion"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6803",
+    "question": "Piers Bizony has written articles for which magazine based in Bristol, UK?",
+    "answer": "BBC Focus"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5172",
+    "question": "In what language was the 2007 Indian romantic drama staring Kareena Kapoor and Shahid Kapoor produced in?",
+    "answer": "Partly Punjabi"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2863",
+    "question": "A Hand Is on the Gate marked the Broadway directorial debut of what American actor who resisted playing stereotypically black roles?",
+    "answer": "Roscoe Lee Browne"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5053",
+    "question": "What kind of result does 2013 Ghana Movie Awards and A Northern Affair have in common?",
+    "answer": "winners"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6762",
+    "question": "The actress known for her role in \"Lost in Translation\" also appears in Untitled Avenger film with which male actor who plays the character Thor?",
+    "answer": "Chris Hemsworth"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6355",
+    "question": "Pajottenland has historically provided beers that include are fermented through yeasts native to what valley?",
+    "answer": "Zenne"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3521",
+    "question": "Did both the Beaulieu Mine and Colomac Mine fall into bankruptcy?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3618",
+    "question": "What does the organization associated with Carl Wieland believe about anything other than the young earth view?",
+    "answer": "a compromise on biblical inerrancy"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3131",
+    "question": "The 2008 American romantic drama film directed by David Fincher won what directing award?",
+    "answer": "Academy Award for Best Art Direction"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1613",
+    "question": "Who was the lead prosecutor for the soilder court-martialed for the premeditated attack at Camp Pennsylvania, Kuwait?",
+    "answer": "Colonel Michael Mulligan"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6946",
+    "question": "What movie was the actor born on May 4, 1946 involved in in 1972?",
+    "answer": "Five Summer Stories"
+  },
+  {
+    "split": "validation",
+    "id": "dev_627",
+    "question": "Flynn Rider is voiced by which American actor and singer born September 29, 1980?",
+    "answer": "Zachary Levi"
+  },
+  {
+    "split": "validation",
+    "id": "dev_985",
+    "question": "How many degrees and minutes south of the equator are the bone fragments of the extinct Ascension night heron found?",
+    "answer": "7°56'"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1270",
+    "question": "Which star of The Human Stain was born in 1937?",
+    "answer": "Anthony Hopkins"
+  },
+  {
+    "split": "validation",
+    "id": "dev_621",
+    "question": "What indigenous American ethnic group that inhabits land in the northern United States and southern Canada was part of the Treaty of Springwells?",
+    "answer": "Odawa"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7263",
+    "question": "Mark Lawrence played for the Dallas Stars and which other NHL team?",
+    "answer": "New York Islanders"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5551",
+    "question": "What is the prefix given to the end of the name to avoid confusion for the winner of the 1996 Record of the Year Grammy?",
+    "answer": "II"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1932",
+    "question": "Do writers John O'Hara and Bobbie Ann Mason share the same nationality?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6447",
+    "question": "Not About Angels was used in the film adaptation of what novel by John Green?",
+    "answer": "The Fault in Our Stars"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5226",
+    "question": "Who is one other client that is represented by the same person that also represents a barrister at Doughty Street Chambers?",
+    "answer": "Angelina Jolie"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4316",
+    "question": "1920 Politics was a Republican political strategy to reassert the authority of the white race in which US state?",
+    "answer": "Hawaii"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4168",
+    "question": "Which How to Steal a Million actor attended the Royal Academy of Dramatic Art?",
+    "answer": "Peter O'Toole"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5733",
+    "question": "What unit of the Air National Guard is located at a base that was home to the 509th Bomb Wing flying the General Dynamics FB-111A?",
+    "answer": "133d Air Refueling Squadron"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5653",
+    "question": "Which movie starring Tony Longo is based on Tonka toy line and Hanna-Barbera television series?",
+    "answer": "Pound Puppies and the Legend of Big Paw"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3972",
+    "question": "What county is Keene High School located in?",
+    "answer": "Cheshire County"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4088",
+    "question": "In what year did the director of The Lion King win the Tony Awards?",
+    "answer": "1998"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7220",
+    "question": "The eldest daughter of Princess Louise of Denmark and Norway was the wife of a king whose motto was what?",
+    "answer": "God and the just cause"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7355",
+    "question": "Crucible is a geodemography computer system created by a company that has stores in how many countries?",
+    "answer": "12"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2372",
+    "question": "Hobart Paving is a single by a band formed in which year ?",
+    "answer": "1990"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4969",
+    "question": "What American broadcasting company broadcasted the comedy show hosted by Emma Willmann?",
+    "answer": "Sirius XM Holdings"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6883",
+    "question": "What type of area did Michel Thomas work in when he was in the French Resistance?",
+    "answer": "rural"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2872",
+    "question": "The city in which the Disney Resort & Spa, Aulani is located in, is colloquially known as what?",
+    "answer": "the \"second city\" of Oahu"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5224",
+    "question": "Hatyapuri was a novel by the filmmaker of what nationality?",
+    "answer": "Indian"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6333",
+    "question": "Which genus of flowering plants has the most species, Caesalpinia or Achimenes?",
+    "answer": "Caesalpinia"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1051",
+    "question": "Are both \"Cooking Light\" and \"Vibe\" magazines?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5918",
+    "question": "What field of study is related to Ovamir Anjum's work and is known as Islamic mysticism?",
+    "answer": "Sufism"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5207",
+    "question": "Which dog is believed to dispel ghosts and evil spirits, Segugio Italiano or Sapsali?",
+    "answer": "Sapsali"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1818",
+    "question": "What singer who sang in church during her childhood did Stacy Barthe pen album tracks for?",
+    "answer": "Katy Perry"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2416",
+    "question": "What was the air date of \"The Simpsons\" episode written by Matt Selman which parodied the VH1 series \"Behind the Music\"?",
+    "answer": "May 21, 2000"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6419",
+    "question": "Which breed, Chinese Chongqing Dog or Kanni, is used for hunting?",
+    "answer": "Kanni"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5885",
+    "question": "Which characters are akin to goblins and were added to a Tilted Mill Entertainment video game in 2009?",
+    "answer": "Orc characters"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4070",
+    "question": "What \"Virtual Choir\"-noted conductor has created works for the Austin-based ensemble Conspirare?",
+    "answer": "Eric Edward Whitacre"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6947",
+    "question": "The Pollution Prevention Act of 1990 expanded a publicly available or private database?",
+    "answer": "publicly available"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7053",
+    "question": "On what kind of field did the team led by head coach Joe Harasymiak play?",
+    "answer": "FieldTurf"
+  },
+  {
+    "split": "validation",
+    "id": "dev_208",
+    "question": "Who has written more than 300 papers, Semyon Aranovich Gershgorin or Pavel Alexandrov?",
+    "answer": "Pavel Sergeyevich Alexandrov"
+  },
+  {
+    "split": "validation",
+    "id": "dev_900",
+    "question": "Who was a more acclaimed guitarist Stephen Christian or Joe Gooch?",
+    "answer": "and lead guitarist"
+  },
+  {
+    "split": "validation",
+    "id": "dev_819",
+    "question": "Haier has North American rights to which appliance company headquartered in Louisville, Kentucky?",
+    "answer": "GE Appliances"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1857",
+    "question": "Tui Flower and Julia child were both known for what?",
+    "answer": "Cooking"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4113",
+    "question": "William James \"Count\" Basie has an album that is a collection of musical pieces from what movie series?",
+    "answer": "James Bond"
+  },
+  {
+    "split": "validation",
+    "id": "dev_8",
+    "question": "Who is older, Annie Morton or Terry Richardson?",
+    "answer": "Terry Richardson"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5760",
+    "question": "What is the nationality of the scientist who invented in Tribometer?",
+    "answer": "Dutch"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1266",
+    "question": "British Airways and EasyJet are both based out of where?",
+    "answer": "London"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3534",
+    "question": "What is the name of second extended play by the artists of the mini-abum Code#01?",
+    "answer": "Code#02 Pretty Pretty"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2751",
+    "question": "The 19 high-rise commercial buildings covering 22 acres between 48th and 51st Streets in New York City feature which style of architecture?",
+    "answer": "The Art Deco style"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4695",
+    "question": "Aleksandras Stulginskis' successor held office between what dates?",
+    "answer": "7 June 1926 to 17 December 1926"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6042",
+    "question": "What Author reflected on the contrast between Ethiopian Airlines and other African Airlines?",
+    "answer": "Ben R. Guttery,"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3970",
+    "question": "Shenley Hall is a house at a parish how far from central London?",
+    "answer": "18.7 miles"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6542",
+    "question": "Which Naperville Central High School quarterback, became the 1988 starting quarterback for the Leicester Panthers?",
+    "answer": "Patrick Sean Payton"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5935",
+    "question": "The Admiral's Men occupied which kind of theatre in the 1590s ?",
+    "answer": "Elizabethan theatre"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2200",
+    "question": "Were Basil Dean and Francis Ford Coppola both alive at some point in time?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_513",
+    "question": "What professions did S. Sylvan Simon and Danny Cannon have in common?",
+    "answer": "director and producer"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4331",
+    "question": "Which KaBoom! Entertainment Inc. film is based on a story by Rudyard Kipling?",
+    "answer": "The Jungle Book (1894)"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3382",
+    "question": "Who wrote lyrics for both \"Little Shop of Horrors\" and the song \"Be Our Guest?\"?",
+    "answer": "Howard Elliott Ashman"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6872",
+    "question": "What speech by Abraham Lincoln was part of Richard Heffner's A Documentary History of the United States?",
+    "answer": "Gettysburg Address"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2363",
+    "question": "Willsmere was a railway station located in which inner suburb from Melbourne Australia?",
+    "answer": "Kew, Melbourne, Australia"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4163",
+    "question": "Hugo Rodríguez Romero is a Spanish footballer who plays for a team in the autonomous community of what?",
+    "answer": "Murcia"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5901",
+    "question": "What year did the CEO of Tata Consultancy Services takeover as Chairman?",
+    "answer": "2017"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5872",
+    "question": "Have singers Yang Yo-seob and Kim Tae-yeon both appeared in group bands?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2936",
+    "question": "What multinational telecommunications company did Robert Orr work for?",
+    "answer": "Motorola"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4924",
+    "question": "Dane William DeHaan starred in a movie directed by Anton Corbijn along side which actor?",
+    "answer": "Robert Pattinson"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1933",
+    "question": "Underfist: Halloween Bash was going to be the setup for a new series spin-off but the contract expired with a cable and television station that was launched on October 1, 19962 by whom?",
+    "answer": "Betty Cohen"
+  },
+  {
+    "split": "validation",
+    "id": "dev_7306",
+    "question": "Actor David Lee Stenstrom played the character Waldo the inventor in a TV show that ran on Nickelodeon during what yeras?",
+    "answer": "1984 to 1985"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6265",
+    "question": "Still Reigning is a live performance DVD that showcases an album described by Kerrang! as what?",
+    "answer": "the heaviest album of all"
+  },
+  {
+    "split": "validation",
+    "id": "dev_52",
+    "question": "What race track in the midwest hosts a 500 mile race eavery May?",
+    "answer": "Indianapolis Motor Speedway"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4926",
+    "question": "What was the original name of the female singing group that recorded \"The Happening\"?",
+    "answer": "The Primettes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3070",
+    "question": "Band-e-Amir Dragons is named after the lakes in which Afghan national park?",
+    "answer": "Band-e Amir National Park"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3127",
+    "question": "What type of crab can be grown in a fishery and is known for its sweet and tender flesh?",
+    "answer": "The Dungeness crab"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3538",
+    "question": "The Bragg–Gray cavity theory was developed by Louis Harold Gray, William Lawrence Bragg, and a man that was knighrted in what year?",
+    "answer": "1920"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4462",
+    "question": "Shannon Purser played the role of June Acosta in a 2017 horror film directed by who?",
+    "answer": "John R. Leonetti"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2616",
+    "question": "Where did the punter for the Dallas Cowboys in the 1980s play college football?",
+    "answer": "Arizona State University"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4025",
+    "question": "The first person to reach both poles named a glacier after which person?",
+    "answer": "the daughter of Fridtjof Nansen."
+  },
+  {
+    "split": "validation",
+    "id": "dev_2859",
+    "question": "David Lightfoot worked on what film loosely based on the murders of tourists by Ivan Milat in the 1990's?",
+    "answer": "Wolf Creek"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1662",
+    "question": "Which of the teams for which Colin Kolles is the former team principal and managing director was sold and renamed Force India at the end of the 2007?",
+    "answer": "Spyker F1"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1377",
+    "question": "What German medium tank, sometimes called the \"Mark V\", that was deployed on the Eastern and Western fronts from mid-1943 provided the armor and suspension for the chassis of the tank destroyer built by Nazi Germany during World War II?",
+    "answer": "The Panther"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2009",
+    "question": "Are both Odds and Supergrass rock bands?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3812",
+    "question": "What career titles do Ed Wood and Fernand Rivers share?",
+    "answer": "actor, writer, producer, and director"
+  },
+  {
+    "split": "validation",
+    "id": "dev_247",
+    "question": "Are  Chrysalis and Look both women's magazines?",
+    "answer": "yes"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1944",
+    "question": "What was the name of the alum by the Scorpions that contained one of their most famous songs written by Klaus Meine and Herman Rarebell?",
+    "answer": "Love at First Sting"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2177",
+    "question": "What abbey, founded in 598, was Clarembald a monk at?",
+    "answer": "St Augustine's Abbey"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3192",
+    "question": "When was the designer of the Disneyland attraction with variants in California, France, Hong Kong, Tokyo, and the Tomorrowland Speedway born?",
+    "answer": "born October 25, 1931"
+  },
+  {
+    "split": "validation",
+    "id": "dev_6664",
+    "question": "What is the name of a Sri Lankan political party associated with the aim of developing a national identity based on shared characteristics and preserving the nation's culture?",
+    "answer": "The Sri Lanka Freedom Party"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5983",
+    "question": "Which building is located a higher numbered street, Americas Tower or One Penn Plaza?",
+    "answer": "Americas Tower"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5320",
+    "question": "The Sentinelese language is the language of people of one of which Islands in the Bay of Bengal?",
+    "answer": "Andaman Islands"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5406",
+    "question": "Who was the electoral division that James Tully  represented in 1928 named after?",
+    "answer": "Sir Edmund Barton"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3474",
+    "question": "Are George Stevens and Luc Besson American cinematographers?",
+    "answer": "no"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2483",
+    "question": "Who won Miss America 2013, which was the 86th Miss America pageant held at the PH Live in Las Vegas?",
+    "answer": "Mallory Hytes Hagan"
+  },
+  {
+    "split": "validation",
+    "id": "dev_134",
+    "question": "This American crime film set in South Los Angeles was written and directed by the same director and writer of screenwriter of \"Street Kings\", \"End of Watch\", \"Sabotage\", \"Fury\" and what other film?",
+    "answer": "Suicide Squad"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4143",
+    "question": "My Babysitter's a Vampire was created by Fresh TV, who also created which Canadian animated sitcom which premiered in Canada on November 7, 2004 on Teletoon?",
+    "answer": "6teen"
+  },
+  {
+    "split": "validation",
+    "id": "dev_877",
+    "question": "What theory was advanced by the author of Progress in Optics?",
+    "answer": "theory of direct scattering and inverse scattering"
+  },
+  {
+    "split": "validation",
+    "id": "dev_98",
+    "question": "In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?",
+    "answer": "Beijing"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5375",
+    "question": "Insomniac Events is part of a partnership with a club founded by an investor of what heritage?",
+    "answer": "Iranian-American"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5868",
+    "question": "Who was born first, Umar Israilov or Ramzan Kadyrov?",
+    "answer": "Ramzan Kadyrov"
+  },
+  {
+    "split": "validation",
+    "id": "dev_5936",
+    "question": "Who died first, Andrei Platonov or John Masefield?",
+    "answer": "Andrei Platonov"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3632",
+    "question": "What city does Saint Paul School of Theology and United Methodist Church of the Resurrection have in common?",
+    "answer": "Kansas"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1400",
+    "question": "Arbie Orenstein is known as a scholar on the life of what composer internationally regarded as France's greatest living composer?",
+    "answer": "Maurice Ravel"
+  },
+  {
+    "split": "validation",
+    "id": "dev_3278",
+    "question": "What is the southern border of the neighborhood that the Bruce Silverstein Gallery is located in?",
+    "answer": "14th Street"
+  },
+  {
+    "split": "validation",
+    "id": "dev_861",
+    "question": "The Black Belly of the Tarantula starred an actress who married what former member of the Beatles?",
+    "answer": "Ringo Starr"
+  },
+  {
+    "split": "validation",
+    "id": "dev_4516",
+    "question": "Which 2017 American 3D film was written by Cinco Paul and Ken Daurio?",
+    "answer": "Despicable Me 3"
+  },
+  {
+    "split": "validation",
+    "id": "dev_2759",
+    "question": "What is the company that currently recognizes the sprinting records set by Leni Junker and Florence Griffith-Joyner?",
+    "answer": "International Association of Athletics Federations"
+  },
+  {
+    "split": "validation",
+    "id": "dev_1962",
+    "question": "What was Thomas Boutflower Bennet's role at The Collegiate School of St Peter?",
+    "answer": "schoolmaster at J. L. Young's Adelaide Educational Institution and at Saint Peter's College."
+  },
+  {
+    "split": "validation",
+    "id": "dev_2325",
+    "question": "Jim Jeffcoat is currently an assistant football coach in a university that was founded how many month before Colorado was admitted to the Union ?",
+    "answer": "five months"
+  }
+]

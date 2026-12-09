@@ -1,0 +1,78 @@
+{
+  "qwen25": {
+    "benchmark": "hotpotqa",
+    "model_family": "qwen2.5",
+    "seed": 0,
+    "mode": "joint",
+    "wm_failure_policy": "error_feedback",
+    "max_revisions": 3,
+    "environment": {
+      "parser_mode": "robust",
+      "max_steps": 4,
+      "history_length": 4,
+      "retrieval_topk": 3,
+      "retrieval_timeout": 30,
+      "max_input_tokens": 4096
+    },
+    "agent": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.05,
+      "max_tokens": 512,
+      "max_input_tokens": 4096,
+      "timeout": 300,
+      "retries": 3,
+      "top_logprobs": 0
+    },
+    "world_model": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.05,
+      "max_tokens": 512,
+      "max_input_tokens": 4096,
+      "timeout": 300,
+      "retries": 3,
+      "top_logprobs": 0
+    }
+  },
+  "qwen35": {
+    "benchmark": "hotpotqa",
+    "model_family": "qwen3.5",
+    "seed": 0,
+    "mode": "joint",
+    "wm_failure_policy": "error_feedback",
+    "max_revisions": 3,
+    "environment": {
+      "parser_mode": "robust",
+      "max_steps": 4,
+      "history_length": 4,
+      "retrieval_topk": 3,
+      "retrieval_timeout": 30,
+      "max_input_tokens": 4096
+    },
+    "agent": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.05,
+      "max_tokens": 512,
+      "max_input_tokens": 4096,
+      "timeout": 300,
+      "retries": 3,
+      "top_logprobs": 0
+    },
+    "world_model": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.05,
+      "max_tokens": 512,
+      "max_input_tokens": 4096,
+      "timeout": 300,
+      "retries": 3,
+      "top_logprobs": 0
+    }
+  }
+}
